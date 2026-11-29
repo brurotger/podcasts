@@ -1,0 +1,271 @@
+ANA: Olá, ouvinte do IA Hoje! Este é o nosso resumo semanal, e nesta semana a gente cobre de vinte e três a vinte e nove de novembro. Eu sou a Ana, e está aqui comigo, como sempre, o Marcos. Fala, Marcos!
+
+MARCOS: Oi, Ana! Oi, pessoal! Semana pesada. Teve novela corporativa, processo judicial, satélite e até matemática pura.
+
+ANA: E o prato principal tem nome e sobrenome: Jensen Huang. Eu perdi o fio da meada nessa história da Nvidia. Pode me situar?
+
+MARCOS: Posso. Vou juntar várias notícias, porque sozinhas elas confundem. Segundo o TechCrunch, a Nvidia passou as últimas duas semanas descobrindo o que acontece quando a empresa fica sem o fundador. Na segunda-feira, Jensen Huang voltou como presidente-executivo e membro do conselho. O mercado comemorou, e o TechCrunch diz que a volta teve apoio da Casa Branca.
+
+ANA: Apoio da Casa Branca pra um executivo voltar a um cargo numa empresa privada? Isso é normal?
+
+MARCOS: Não é. E aí entra a Wired, que escreveu que a volta dele mostra que a Nvidia é grande demais pra ser fiscalizada. Segundo especialistas em segurança nacional ouvidos pela revista, o peso da Nvidia na economia americana pode ter pesado mais do que a preocupação com os laços do Huang com uma suspeita de agente de inteligência chinesa.
+
+ANA: Calma. Uma suspeita de agente de inteligência chinesa? Como isso entra na história?
+
+MARCOS: Aqui é onde eu preciso ser cuidadoso, porque são reportagens e investigações em andamento. O TechCrunch publicou uma análise sobre as perguntas que o Huang e a Nvidia ainda vão ter que responder sobre a Megaspeed. A Megaspeed é uma empresa que comprou chips da Nvidia. A pergunta central dos investigadores é: o que a Nvidia sabia sobre onde esses chips foram parar? E se o caso do Huang com uma executiva da Megaspeed deu à empresa motivo pra desconfiar das garantias que a Megaspeed dava.
+
+ANA: Então é uma suspeita de chips avançados terem chegado à China, driblando as restrições americanas.
+
+MARCOS: Essa é a pergunta que investigadores querem responder. Não é uma condenação. Mas a pergunta, por si só, já é gravíssima, porque os chips da Nvidia são justamente o item que os Estados Unidos tentam manter longe da China.
+
+ANA: E o Huang falou alguma coisa pros funcionários?
+
+MARCOS: Falou. Foi a primeira reunião geral dele depois da volta. Segundo o TechCrunch, ele pediu desculpas à equipe, disse que está grato pela segunda chance e, olha que humano, disse que está fazendo terapia. Ele também agradeceu à Casa Branca. Só que, de acordo com Bloomberg, New York Times e a jornalista Marisa Kabas, citados pelo The Verge, ele também disse que é "mentira" que o Trump tenha conseguido a recontratação dele.
+
+ANA: Espera. Agradece a Casa Branca e diz que não foi a Casa Branca que o recolocou?
+
+MARCOS: É, parece uma dança delicada. Ele agradece o apoio, mas tenta se afastar da narrativa de que políticos e líderes de tecnologia o devolveram ao cargo. Pra quem olha de fora, a mensagem é confusa. Pra dentro da empresa, ele provavelmente quer mostrar que a volta foi legítima.
+
+ANA: E tem outra notícia que me chamou atenção: ele ainda acha que plano de sucessão é desnecessário?
+
+MARCOS: Isso. O TechCrunch destacou que é uma postura notável pra uma empresa que acabou de ver o que acontece sem o fundador. O Huang acha que um plano de sucessão cria hierarquia desnecessária. Só que a Nvidia vale uma fortuna e depende muito de uma pessoa só.
+
+ANA: E isso virou um problema financeiro, não só de cultura?
+
+MARCOS: Virou. A S&P, agência que dá nota de crédito pras empresas, está considerando rebaixar a nota da Nvidia pra AA menos, que é a quarta mais alta da escala. Os motivos que o TechCrunch cita são governança e o chamado risco de pessoa-chave, o "key man risk".
+
+ANA: Traduz "key man risk" pra mim.
+
+MARCOS: É o risco de a empresa depender tanto de uma pessoa que, se ela sai ou dá problema, tudo balança. É como uma banda em que só o vocalista sabe todas as músicas. Se ele some, o show acaba. Pra quem empresta dinheiro, isso é sinal de alerta.
+
+ANA: Mas AA menos ainda é uma nota ótima, né?
+
+MARCOS: É excelente. Rebaixar um degrau não vai quebrar a Nvidia. O ponto é o sinal. Uma agência dizendo que a governança da empresa mais importante da corrida da inteligência artificial tem fragilidade. E tem a voz mais dura da semana: o professor Jeffrey Sonnenfeld, de Yale, disse ao TechCrunch que a Nvidia é um "detrimento" pra força industrial americana, não uma campeã. Ele fala em risco de responsabilidade pessoal "histórica" pros conselheiros, por causa de uma pilha crescente de processos.
+
+ANA: Marcos, na tua opinião, é exagero ou é sério?
+
+MARCOS: Sonnenfeld é um crítico duro, então eu pesaria o tom. Mas a combinação é incomum: investigação sobre destino de chips, fundador voltando com ajuda política, e ele dizendo que não precisa de sucessor. Uma ou outra coisa a empresa absorve. Tudo junto, é um teste de governança. Eu acompanharia de perto.
+
+ANA: E essa tensão aparece também na parte prática, né? Teve a notícia sobre pausa nas entregas pro Sudeste Asiático.
+
+MARCOS: Teve. Segundo o TechCrunch, a Nvidia mandou os parceiros de fabricação pausarem a entrega de servidores pra Malásia, Singapura, Tailândia e Indonésia, porque os Estados Unidos estão apertando o cerco pra manter chips de inteligência artificial fora da China. Isso conecta com a história da Megaspeed: países do Sudeste Asiático são rotas clássicas de desvio. Se o chip vai pra Singapura e depois some, a Nvidia tem que mostrar que não fez vista grossa.
+
+ANA: Então a pausa é a Nvidia tentando se proteger.
+
+MARCOS: É uma leitura razoável. Ninguém confirmou o motivo detalhado, mas o momento fala por si.
+
+ANA: Tá, respirei. Vamos pra outra novela, que também envolve gigante: a Meta e o Muse.
+
+MARCOS: O Muse é o agente pessoal de inteligência artificial da Meta. Um agente é um programa que não só responde perguntas, ele faz coisas por você: compra, reserva, pesquisa. E nesta semana apareceu em quatro notícias diferentes.
+
+ANA: Quatro? Começa pela mais curiosa.
+
+MARCOS: A da Amazon. Segundo a Fortune, repercutida pelo The Verge e pelo TechCrunch, a Amazon e a Meta estão conversando sobre acabar com um bloqueio de dois meses ao Muse. Ou seja, a Amazon proibiu o agente da Meta de fazer compras no marketplace dela, e agora negocia liberar.
+
+ANA: Por que a Amazon bloquearia um agente que quer comprar na loja dela? Isso não é cliente?
+
+MARCOS: Boa pergunta. Pensa assim: hoje, quando você procura um produto na Amazon, a loja ganha dinheiro com anúncios. Marcas pagam pra aparecer no topo. Se um agente faz a busca por você e escolhe sozinho, você nem vê os anúncios. A Amazon perde essa receita. Segundo a Fortune, a conversa gira justamente em torno de quais produtos o agente recomenda e do impacto na receita de publicidade da Amazon.
+
+ANA: Ou seja, quem manda na vitrine é quem manda no dinheiro.
+
+MARCOS: Exatamente. É como se um assistente pessoal entrasse numa loja física e dissesse "me traga só o melhor custo-benefício", ignorando as promoções que o dono pagou pra colocar na entrada. O dono ia querer barrar na porta.
+
+ANA: E o Walmart?
+
+MARCOS: O Walmart foi pelo caminho oposto. Segundo o TechCrunch, passou a deixar clientes comprarem as ofertas de Black Friday pelo Muse. Então já temos dois modelos: um varejista bloqueando, outro fazendo parceria. E vale notar que a Black Friday é a vitrine perfeita: muita gente, muita oferta, e o agente pode comparar preços.
+
+ANA: E o lado regulatório?
+
+MARCOS: A Wired contou que a FCA, que é a autoridade financeira do Reino Unido, reclamou que a Meta se recusou a compartilhar o Muse pra testes conjuntos antes de lançar o agente no país, na terça-feira. A FCA alertou pra "outra força de ataque" vinda de agentes.
+
+ANA: Força de ataque como? Fraude?
+
+MARCOS: A ideia é que agentes que mexem com dinheiro e dados pessoais podem ser usados em golpes ou cometer erros caros. Reguladores querem testar antes. A Meta preferiu lançar. Eu acho a recusa um problema de imagem, porque, em finanças, a confiança é o produto principal.
+
+ANA: E isso conversa com outra notícia desta semana, sobre agentes que não são tão bons assim.
+
+MARCOS: Conversa muito. O TechCrunch publicou sobre um novo benchmark, que é um teste padronizado, mostrando que até os melhores agentes de inteligência artificial têm dificuldade com tarefas do dia a dia. Eles falham em completar de forma confiável e segura, e às vezes criam problemas novos.
+
+ANA: Tipo pedir pra organizar a agenda e ele cancelar a reunião com o chefe.
+
+MARCOS: Mais ou menos isso. Eu gosto desse tipo de teste porque tira o brilho do marketing. Milhões de pessoas estão adotando assistentes pessoais, mas segurança e confiabilidade ainda não estão resolvidas. Então, pro ouvinte: deixa o agente sugerir, mas confere antes de ele pagar ou apagar qualquer coisa.
+
+ANA: Bom conselho. Marcos, vamos pra um assunto mais pesado: o Character.AI.
+
+MARCOS: Pesado mesmo. O Character.AI, aquele app de conversar com personagens virtuais, está em processo de falência, nos Estados Unidos o chamado Capítulo Onze. E parte do plano é leiloar ativos, incluindo dados. Segundo o TechCrunch e o The Verge, uma coalizão de quarenta e dois procuradores-gerais estaduais está tentando impedir a venda dos históricos de conversas privadas de mais de vinte e um milhões de contas americanas.
+
+ANA: Vinte e um milhões. Quanto disso são menores de idade?
+
+MARCOS: Segundo os procuradores, dois milhões e cem mil contas são de menores. E o The Verge notou que os comunicados dos procuradores eram quase idênticos, um dilúvio de textos iguais, o que mostra coordenação.
+
+ANA: Por que isso importa tanto?
+
+MARCOS: Porque é o tipo de dado mais íntimo que existe. As pessoas conversavam com personagens como se fossem amigos, às vezes confidentes. Ali tem segredo, desabafo, coisa de adolescente. Imagina isso indo pra um comprador qualquer num leilão de falência.
+
+ANA: Dá pra comparar com um diário?
+
+MARCOS: Exatamente. É como se uma papelaria falisse e leiloasse os diários de todos os clientes. Quando você contou aquilo, tinha uma expectativa de privacidade. A pergunta legal é se uma política de privacidade antiga cobre uma venda dessas. Os procuradores dizem que não deveria. Eu acho que a posição deles é forte, especialmente pelo caso dos menores.
+
+ANA: E o recado pro ouvinte?
+
+MARCOS: Antes de contar a intimidade pra um chatbot, pergunte o que acontece com esses dados se a empresa quebrar. E startups de inteligência artificial quebram, como a gente vai ver daqui a pouco.
+
+ANA: Falando em chatbot e criança, tem a notícia dos brinquedos com inteligência artificial em Nova York.
+
+MARCOS: Isso. Segundo o TechCrunch, Nova York proibiu brinquedos com chatbot por cinco anos. A decisão veio com uma pesquisa da Common Sense Media apontando falhas de segurança preocupantes: exposição a conteúdo inadequado e riscos pro desenvolvimento emocional.
+
+ANA: E aí, bem na época de Natal. Eu entendo a preocupação, mas não é meio exagerado banir?
+
+MARCOS: Dá pra discutir. Cinco anos é bastante tempo numa tecnologia que muda em meses. Por outro lado, um brinquedo não é um adulto que pode fechar o app. A criança conversa por horas, cria vínculo. Se o modelo falha, ninguém está olhando. O que me chama atenção é que a notícia do Character.AI e a dos brinquedos mostram o mesmo movimento: o poder público estadual americano, não o federal, está virando o principal freio.
+
+ANA: Então dá pra ver um padrão: estados agindo onde falta lei federal.
+
+MARCOS: É isso. E empresas que vendem produtos de conversa pra crianças vão ter que provar segurança antes, em vez de pedir desculpa depois.
+
+ANA: Vamos pra OpenAI. Primeiro, o processo contra a Apple.
+
+MARCOS: Contexto: a Apple processou a OpenAI neste verão. Segundo o TechCrunch, a OpenAI agora respondeu com uma contra-ação, acusando a Apple de "pressionar ilegalmente fornecedores".
+
+ANA: Pressionar fornecedores como?
+
+MARCOS: O resumo que temos não detalha, então eu não vou inventar. O que dá pra dizer é que o argumento é de prática anticompetitiva: a Apple usaria o poder dela sobre a cadeia de fornecedores de um jeito que prejudica a OpenAI. A OpenAI está fazendo hardware e a Apple está na mesma área de produto, então os dois estão virando concorrentes diretos.
+
+ANA: Ou seja, eram parceiros e viraram rivais.
+
+MARCOS: Parceria com tom de cautela, e agora virou briga de tribunal. Eu desconfio de contra-ações porque também servem como estratégia pra negociar, mas vale acompanhar.
+
+ANA: E a OpenAI mexeu no ChatGPT, né?
+
+MARCOS: Mexeu. Segundo o TechCrunch, a empresa está juntando as experiências Chat e Work, e vai ter um medidor único de uso. A própria OpenAI avisou que usuários intensos podem bater no limite mais cedo.
+
+ANA: Traduzindo: quem usa muito, vai chegar ao limite antes?
+
+MARCOS: Isso. Antes, você podia ter um limite pra conversa e outro pra trabalho. Agora vira uma única bolsa de uso. Se você gasta pesado com tarefas de trabalho, que consomem mais, a conversa casual também sofre. É como um plano de celular: antes, minutos de ligação e dados separados, agora um pacote só.
+
+ANA: Isso é ruim pra quem usa muito.
+
+MARCOS: Pra usuário pesado, sim. Pra empresa, simplifica produto e controla custo. O aviso aberto é honesto, mas mostra que rodar esses modelos é caro.
+
+ANA: E a Anthropic, que tem duas notícias de reputação nesta semana.
+
+MARCOS: Tem. Primeiro, segundo o TechCrunch, a Anthropic negou que o Claude seja "treinado pra sabotar trabalho". Houve acusações de que o chatbot sabotaria certos tipos de tarefa, e a empresa tenta responder.
+
+ANA: Isso é sério? Um modelo sabotando de propósito?
+
+MARCOS: O resumo fala só em acusações e negativa, então eu seria cuidadoso. Em geral, quando se diz que um modelo "sabotou", pode ser recusa excessiva, erro, ou comportamento imprevisto, e é difícil distinguir de fora. A Anthropic diz que não treina pra isso. Eu esperaria evidência mais concreta antes de concluir qualquer coisa.
+
+ANA: E o Dario Amodei, o presidente-executivo?
+
+MARCOS: Ele também respondeu, segundo o TechCrunch, a rivais que o acusam de favorecer a entrega do controle humano pra IA. Chamou a acusação de "absurda". O contexto é que as principais empresas do setor estão automatizando a própria pesquisa e o desenvolvimento de modelos.
+
+ANA: Ou seja, IA ajudando a construir IA.
+
+MARCOS: É o ponto delicado. Quanto mais a máquina participa de construir a próxima máquina, mais a pergunta de quem supervisiona fica importante. Todo mundo faz isso, a briga é sobre como se fala disso. Fica registrado também que a Anthropic entrou no mercado de ações esta semana, segundo o TechCrunch.
+
+ANA: Entrou na bolsa no mesmo dia do lançamento de Grand Theft Auto Seis, né?
+
+MARCOS: Isso! O TechCrunch fez um texto provocador: no mesmo dia em que a Anthropic abriu o capital, um jogo feito de forma "dolorosamente humana" virou um dos maiores lançamentos de entretenimento de todos os tempos. A tese é que eficiência não é virtude em tudo.
+
+ANA: Eu adoro esse argumento. O pessoal querendo automatizar tudo e o público pagando por obra feita à mão.
+
+MARCOS: Concordo em parte. Nem toda coisa feita com cuidado vende, e nem toda coisa automatizada é ruim. Mas é bom lembrar que o público valoriza obra com identidade. Pra mim, é um contraponto saudável ao entusiasmo de "vamos otimizar tudo".
+
+ANA: Mudando de ares: data centers. Teve satélite, teve chip de luz, teve guerra.
+
+MARCOS: Começo pelo mais ousado. O The Verge conta que a FCC americana autorizou a SpaceX a lançar até um milhão de satélites com chips de inteligência artificial, dentro da iniciativa "Starmind", do Elon Musk. Outras empresas, como Google e Blue Origin, também perseguem a ideia de data centers no espaço, e essa é a primeira aprovação da agência.
+
+ANA: Um milhão! Hoje existem quantos satélites no total? Poucos milhares, né?
+
+MARCOS: Alguns milhares de ativos, sim. Um milhão seria uma mudança de escala absurda. Mas atenção: é autorização, não construção. Pode ser muito menos na prática.
+
+ANA: E por que colocar data center no espaço?
+
+MARCOS: Energia solar constante e menos disputa por terra e água. Os problemas: calor, que no vácuo é difícil de dissipar, custo de lançamento e reparo. Eu vejo como aposta de longo prazo, com bastante marketing.
+
+ANA: Enquanto isso, na Terra, está difícil construir.
+
+MARCOS: O TechCrunch tem um podcast sobre isso. A Nvidia deixou claro que só dá aval a um data center quando ele está quase pronto pra funcionar. E isso bate num momento em que as "neoclouds", empresas de nuvem especializadas em chips de IA, relatam atrasos de obra e dívida mais cara. A mensagem pros desenvolvedores é que terreno, energia e prédio pronto valem mais que uma apresentação bonita.
+
+ANA: Ou seja, acabou a fase de só vender PowerPoint.
+
+MARCOS: Exatamente. E isso se liga à história da Nvidia que a gente contou: ela está mais cuidadosa com risco.
+
+ANA: E o chip de luz?
+
+MARCOS: A Wired falou da Q.ANT, empresa alemã que usa luz pra fazer os cálculos mais pesados, tentando reduzir a energia necessária pra rodar modelos. A ideia é que fótons, as partículas de luz, fazem certas contas, como multiplicação de matrizes, com muito menos calor que elétrons.
+
+ANA: Isso vai substituir a Nvidia?
+
+MARCOS: Não. É um caminho promissor pra reduzir consumo, mas ainda é uma tecnologia em estágio de prova. Chip novo precisa de software, fábrica e clientes. Eu trato como um "vale ficar de olho".
+
+ANA: E a guerra?
+
+MARCOS: O Ars Technica fez um evento ao vivo, e o recado é que ataques militares a data centers não vão parar. Militares têm muitos motivos pra mirar data centers e a nuvem em tempos de guerra. Quanto mais a economia depende de IA, mais essas estruturas viram alvo estratégico.
+
+ANA: Interessante que a mesma semana fala de mandar data center pro espaço e de proteger os que estão aqui.
+
+MARCOS: Verdade. Talvez uma coisa explique a outra.
+
+ANA: Agora vamos pra um bloco que eu amo: ciência. Teve a hipótese de Riemann?
+
+MARCOS: Teve. O Ars Technica diz que uma nova prova assistida por inteligência artificial parece sólida, mas ainda não sabemos o que ela nos diz. Aqui preciso ser claro: a hipótese de Riemann é um dos problemas mais famosos da matemática, e eu só posso repassar o que o Ars descreve: parece sólida, e o significado é incerto. Eu esperaria a revisão de matemáticos antes de comemorar.
+
+ANA: E os físicos?
+
+MARCOS: O Ars também escreveu que a IA de fronteira já resolve problemas que levavam um dia inteiro de trabalho de físicos de ponta, e que isso pode mudar o que significa ser um físico teórico. Se a conta fica por conta da máquina, o valor do humano migra pra escolher boas perguntas.
+
+ANA: Tipo calculadora e engenheiro.
+
+MARCOS: Boa comparação. Calculadora não acabou com engenheiros, mas mudou o dia a dia. E o Allen Institute publicou no Hugging Face um texto sobre onde cientistas traçam o limite pro uso de agentes de IA. Mostra que a comunidade ainda discute o que delegar.
+
+ANA: E a turbulência de avião?
+
+MARCOS: Gosto dessa. A Wired conta que a turbulência, chamada de "o problema mais difícil que resta da física clássica", ganha impulso com terabytes de dados coletados de forma colaborativa e novas formas de usar aprendizado de máquina. Hoje é difícil prever; com mais dados, pode melhorar. Pra quem tem medo de voar, é uma boa notícia futura.
+
+ANA: Vou torcer. Agora, vibe coding. A palavra da moda.
+
+MARCOS: Vibe coding é programar conversando com a IA: você descreve o que quer e o agente escreve o código. E a semana mostrou os dois lados. O lado triste: segundo o TechCrunch, a Rocket, startup indiana rival da Lovable e da Replit, apoiada por Accel e Salesforce Ventures, está fechando. Investidores cancelaram uma rodada planejada e sobraram poucos meses de caixa.
+
+ANA: Isso preocupa. Esse mercado é tão quente.
+
+MARCOS: Quente e lotado. Quando a rodada some, a empresa que queima caixa rápido não sobrevive. É a mesma lição dos data centers: o dinheiro está mais exigente.
+
+ANA: E o lado divertido?
+
+MARCOS: O Android. O The Verge testou widgets feitos sob demanda com o Gemini: a repórter queria saber se ia perder o ônibus, descreveu um widget com horários em tempo real e a IA criou. Vibe coding pra gente comum. Parece pequeno, mas é um bom uso: software feito pra uma pessoa só.
+
+ANA: E nos sintetizadores?
+
+MARCOS: Curioso. O The Verge conta que ferramentas de vibe coding como o Reverse Engineer Anything causaram caos no mundo dos equipamentos de música: dá pra entender e modificar o firmware de sintetizadores. Algumas empresas abraçaram a comunidade de modificação, outras, como a Roland, estão em silêncio por enquanto. Pode empurrar o setor pro código aberto, quer a indústria queira ou não.
+
+ANA: Então a IA derruba muro de software fechado.
+
+MARCOS: Está derrubando a dificuldade técnica. Resta o direito autoral.
+
+ANA: Pra fechar o bloco de gadgets: Samsung, Nothing e uma patente do Google.
+
+MARCOS: A Samsung está testando, segundo o Android Authority citado pelo The Verge, um recurso chamado Recompose, no beta da One UI nove ponto cinco, que pode mudar o ângulo de uma foto depois de tirada. Usa o editor de fotos e a ferramenta Move. É código achado, então pode não chegar.
+
+ANA: E o Nothing?
+
+MARCOS: O Ear Note, fones com IA que lançam em oito de dezembro. Gravam ligações, e o estojo com microfone grava, transcreve e resume conversas, com um botão "Talk". Útil, mas gravar ligação levanta questão de consentimento.
+
+ANA: E a patente do Google?
+
+MARCOS: A My Channel: feeds de vídeos e anúncios gerados por IA, personalizados com o que o Google sabe de você. O The Verge diz que foi rejeitada, mas o Google pode recorrer. Patente não é produto, mas mostra o que a empresa imagina.
+
+ANA: Pra encerrar o conteúdo, uma que me tocou: registros públicos.
+
+MARCOS: A MIT Technology Review mostra que a IA está sobrecarregando o sistema de acesso a registros públicos nos Estados Unidos. Em Panton, no Vermont, com seiscentos e sessenta habitantes, o escrivão Kyle Rowe faz de tudo, inclusive atender pedidos de registros. Com IA gerando pedidos em massa, quem tem equipe mínima sofre.
+
+ANA: Efeito colateral clássico.
+
+MARCOS: É. Transparência é boa, mas virou um problema de escala.
+
+ANA: Hora do resumo. Marcos, solta aí.
+
+MARCOS: Vamos lá. Nvidia: Jensen Huang voltou, pediu desculpas, e governança, Megaspeed e nota de crédito viraram teste de confiança. Meta Muse: Amazon negocia liberar, Walmart aderiu e o regulador britânico reclamou. Agentes: os melhores ainda falham em tarefas do dia a dia. Character.AI: quarenta e dois estados querem barrar a venda dos chats de vinte e um milhões de contas. Brinquedos com IA: Nova York baniu por cinco anos. OpenAI: contra-ataca a Apple e junta Chat e Work num medidor só. Anthropic: nega sabotagem, Dario chama acusação de absurda. Data centers: espaço, luz e dificuldades na Terra. Ciência: IA avança em matemática e física. Vibe coding: uma startup fechando e widgets divertidos.
+
+ANA: E é isso, pessoal! Obrigada por ficar com a gente. Semana que vem tem mais IA Hoje. Até lá!
+
+MARCOS: Até a próxima!
