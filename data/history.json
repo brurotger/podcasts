@@ -1,649 +1,5 @@
 {
   "items": {
-    "3aeb7d432de9f2c9": {
-      "title": "Brian Chesky interview: AI agents need their own operating system",
-      "norm_title": "briancheskyinterviewaiagentsneedtheirownoperatingsystem",
-      "url": "https://techcrunch.com/2026/10/01/brian-chesky-interview-ai-agents-need-their-own-operating-system/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "943d9cc617edf75b": {
-      "title": "Introducing Olmo-core 3: Open, scalable training infrastructure for large MoEs",
-      "norm_title": "introducingolmocore3openscalabletraininginfrastructureforlargemoes",
-      "url": "https://huggingface.co/blog/allenai/olmocore3",
-      "source": "Hugging Face",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "acdb400ede07657b": {
-      "title": "OpenAI’s new agent is a shot at Meta — but can it compete with free?",
-      "norm_title": "openaisnewagentisashotatmetabutcanitcompetewithfree",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1003399/meta-openai-ai-agents-muse-dots-battle",
-      "source": "The Verge",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "32de512018089d26": {
-      "title": "Photon held a funeral for mobile apps. Now it has $4.5M to help replace them with agents.",
-      "norm_title": "photonheldafuneralformobileappsnowithas45mtohelpreplacethemwithagents",
-      "url": "https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "848e94ac9dabe6f5": {
-      "title": "Inside our months-long investigation into Kevin O’Leary’s Utah data center debacle",
-      "norm_title": "insideourmonthslonginvestigationintokevinolearysutahdatacenterdebacle",
-      "url": "https://www.theverge.com/podcast/1002851/utah-ai-data-center-stratos-kevin-oleary-investigation-backlash",
-      "source": "The Verge",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "a333f4dfb3befdb6": {
-      "title": "Hearing tech startup Legato launches its AI hearing glasses",
-      "norm_title": "hearingtechstartuplegatolaunchesitsaihearingglasses",
-      "url": "https://techcrunch.com/2026/10/01/hearing-tech-startup-legato-launches-its-ai-hearing-glasses/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "30f200aefbcb7b4b": {
-      "title": "Satlyt, founded by a former Google and SpaceX product manager, raises $8M to run AI on satellites",
-      "norm_title": "satlytfoundedbyaformergoogleandspacexproductmanagerraises8mtorunaionsatellites",
-      "url": "https://techcrunch.com/2026/10/01/satlyt-founded-by-a-former-google-and-spacex-product-manager-raises-8m-to-run-ai-on-satellites/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "ec87e98120ad8311": {
-      "title": "Elon Musk’s Grokipedia has a ‘newly refreshed’ design",
-      "norm_title": "elonmusksgrokipediahasanewlyrefresheddesign",
-      "url": "https://www.theverge.com/tech/1003068/elon-musk-grokipedia-v-0-3-spacexai",
-      "source": "The Verge",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "9a708fe28d311c4d": {
-      "title": "Google releases Gemini 4 Argon, called its most powerful model yet",
-      "norm_title": "googlereleasesgemini4argoncalleditsmostpowerfulmodelyet",
-      "url": "https://techcrunch.com/2026/09/30/google-releases-gemini-4-argon-called-its-most-powerful-model-yet/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "00274330707ce12e": {
-      "title": "Valor, Atreides, and Sequoia back AI startup Flow Engineering at $750M valuation",
-      "norm_title": "valoratreidesandsequoiabackaistartupflowengineeringat750mvaluation",
-      "url": "https://techcrunch.com/2026/09/30/valor-atreides-and-sequoia-back-ai-startup-flow-engineering-at-750m-valuation/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "7637c20cf2a6755a": {
-      "title": "Google announces Gemini 4 and says it’s so capable that only ‘trusted cyber defenders’ can have it right now",
-      "norm_title": "googleannouncesgemini4andsaysitssocapablethatonlytrustedcyberdefenderscanhaveitrightnow",
-      "url": "https://www.theverge.com/tech/1002980/google-gemini-4-argon",
-      "source": "The Verge",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "68fe6d265cefad1e": {
-      "title": "Trump’s AI Safety ‘Accord’ Is a Fancy Pinky-Swear",
-      "norm_title": "trumpsaisafetyaccordisafancypinkyswear",
-      "url": "https://www.wired.com/story/trumps-ai-safety-accord-is-a-fancy-pinky-swear/",
-      "source": "Wired",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "5aca94d2b1fc1cfa": {
-      "title": "Google announces Gemini 4 Argon AI model, but you can't use it yet",
-      "norm_title": "googleannouncesgemini4argonaimodelbutyoucantuseityet",
-      "url": "https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "4151b1c859d59ad6": {
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "norm_title": "gemini4argonournexteraoffrontierintelligence",
-      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "source": "Google DeepMind",
-      "seen_at": "2026-10-01T15:52:44.182758+00:00"
-    },
-    "0c367060ef1a78a7": {
-      "title": "The latest AI news we announced in September 2026",
-      "norm_title": "thelatestainewsweannouncedinseptember2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
-      "source": "Google AI",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "3d0ab315d822e253": {
-      "title": "TechCrunch Disrupt 2026: Blackstone’s Jas Khaira on building the next generation of AI giants",
-      "norm_title": "techcrunchdisrupt2026blackstonesjaskhairaonbuildingthenextgenerationofaigiants",
-      "url": "https://techcrunch.com/2026/10/02/techcrunch-disrupt-2026-blackstones-jas-khaira-on-building-the-next-generation-of-ai-giants/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "7b1daf258b4dce1b": {
-      "title": "Trump’s Crazy AI Rebrand Was a Loyalty Test for Tech Execs—and It Worked",
-      "norm_title": "trumpscrazyairebrandwasaloyaltytestfortechexecsanditworked",
-      "url": "https://www.wired.com/story/trumps-crazy-ai-rebrand-was-a-loyalty-test-for-tech-execs-and-it-worked/",
-      "source": "Wired",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "9323bf5acd7bac70": {
-      "title": "The 7-year-old Nvidia Shield TV is now $100 more expensive thanks to AI",
-      "norm_title": "the7yearoldnvidiashieldtvisnow100moreexpensivethankstoai",
-      "url": "https://arstechnica.com/gadgets/2026/10/the-7-year-old-nvidia-shield-tv-is-now-100-more-expensive-thanks-to-ai/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "bae8ba33b75f24d7": {
-      "title": "TechCrunch Disrupt 2026: Clay’s Kareem Amin on the rise of the GTM engineer",
-      "norm_title": "techcrunchdisrupt2026clayskareemaminontheriseofthegtmengineer",
-      "url": "https://techcrunch.com/2026/10/02/techcrunch-disrupt-2026-clays-kareem-amin-on-the-rise-of-the-gtm-engineer/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "cfb8cd4325532f3d": {
-      "title": "Last 24 hours: Exhibit at TechCrunch Disrupt 2026 and reach 10,000+ tech leaders",
-      "norm_title": "last24hoursexhibitattechcrunchdisrupt2026andreach10000techleaders",
-      "url": "https://techcrunch.com/2026/10/02/last-24-hours-exhibit-at-techcrunch-disrupt-2026-and-reach-10000-tech-leaders/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "035e74294ffbaac1": {
-      "title": "AI hallucinations are making entitled customers even worse",
-      "norm_title": "aihallucinationsaremakingentitledcustomersevenworse",
-      "url": "https://www.theverge.com/report/1002963/ai-hallucinations-customer-service-jobs-agents",
-      "source": "The Verge",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "ac85aa91104b0f03": {
-      "title": "If a data center is camouflaged in the woods, will anyone hate it?",
-      "norm_title": "ifadatacenteriscamouflagedinthewoodswillanyonehateit",
-      "url": "https://www.theverge.com/tech/1003681/microsoft-data-centers-ai-environment-biomimicry",
-      "source": "The Verge",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "17ac726eee47fd6d": {
-      "title": "Amazon writes scary blog warning communities not to block data centers",
-      "norm_title": "amazonwritesscaryblogwarningcommunitiesnottoblockdatacenters",
-      "url": "https://www.theverge.com/tech/1003929/amazon-ai-data-center-blog-warning",
-      "source": "The Verge",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "8d53c75867202cd5": {
-      "title": "A Flaw in ChatGPT’s Mac App Could Have Let Hackers Grab Sensitive Data",
-      "norm_title": "aflawinchatgptsmacappcouldhavelethackersgrabsensitivedata",
-      "url": "https://www.wired.com/story/a-flaw-in-chatgpts-mac-app-could-have-let-hackers-grab-sensitive-data/",
-      "source": "Wired",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "dfb184fddb96e4ff": {
-      "title": "AI music maker Suno now generates spoken words",
-      "norm_title": "aimusicmakersunonowgeneratesspokenwords",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1003925/suno-speech-ai-voice-feature-beta-availability",
-      "source": "The Verge",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "9b8a40d89ed35d1b": {
-      "title": "Health Care Workers Are Tired of Cleaning Up Palantir’s Mess",
-      "norm_title": "healthcareworkersaretiredofcleaninguppalantirsmess",
-      "url": "https://www.wired.com/story/healthcare-workers-are-tired-of-cleaning-up-palantirs-mess/",
-      "source": "Wired",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "329753c5d9d94a2c": {
-      "title": "Don’t be fooled—LLMs don’t reason",
-      "norm_title": "dontbefooledllmsdontreason",
-      "url": "https://www.technologyreview.com/2026/10/02/1145639/dont-be-fooled-llms-dont-reason/",
-      "source": "MIT Technology Review",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "888e9d33d015fc17": {
-      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-      "norm_title": "autosynthdatageneratingtrainingdataforenterpriseagents",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "source": "Hugging Face",
-      "seen_at": "2026-10-02T15:11:52.687646+00:00"
-    },
-    "dc8d071ac16e0a4e": {
-      "title": "All the AI agents that can live in your text messages",
-      "norm_title": "alltheaiagentsthatcanliveinyourtextmessages",
-      "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "6e187230b175bca0": {
-      "title": "Muse Creates Detailed Profiles of All Your Friends and Family",
-      "norm_title": "musecreatesdetailedprofilesofallyourfriendsandfamily",
-      "url": "https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/",
-      "source": "Wired",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "4ded431806900a01": {
-      "title": "Meta wants your next gadget to be Muse-infused",
-      "norm_title": "metawantsyournextgadgettobemuseinfused",
-      "url": "https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "c57093ff01e47fbb": {
-      "title": "Apple changes full-disk access permissions to curb abuse from AI agents",
-      "norm_title": "applechangesfulldiskaccesspermissionstocurbabusefromaiagents",
-      "url": "https://arstechnica.com/security/2026/10/apple-changes-full-disk-access-permissions-to-curb-abuse-from-ai-agents/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "4778cda9b62cc301": {
-      "title": "Sean Parker is rebuilding Stability AI around music",
-      "norm_title": "seanparkerisrebuildingstabilityaiaroundmusic",
-      "url": "https://techcrunch.com/2026/10/02/sean-parker-is-rebuilding-stability-ai-around-music/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "b3db75591e9361e3": {
-      "title": "Meta open sources code to let you make Muse AI gadgets",
-      "norm_title": "metaopensourcescodetoletyoumakemuseaigadgets",
-      "url": "https://www.theverge.com/tech/1004330/meta-muse-ai-gadgets-home-link",
-      "source": "The Verge",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "f48356e0a0ff2cec": {
-      "title": "Amazon’s $1B plan to combat data center backlash draws more backlash",
-      "norm_title": "amazons1bplantocombatdatacenterbacklashdrawsmorebacklash",
-      "url": "https://arstechnica.com/tech-policy/2026/10/amazons-1b-plan-to-combat-data-center-backlash-draws-more-backlash/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "4195a4e2c026a5fe": {
-      "title": "Apple will limit Mac disk access as AI agents ‘substantially’ increase risk",
-      "norm_title": "applewilllimitmacdiskaccessasaiagentssubstantiallyincreaserisk",
-      "url": "https://www.theverge.com/tech/1004295/apple-limit-mac-disk-access-ai-agents",
-      "source": "The Verge",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "145670a922a59a94": {
-      "title": "US arrests tech CEO accused of smuggling $300M in Nvidia chips into China",
-      "norm_title": "usarreststechceoaccusedofsmuggling300minnvidiachipsintochina",
-      "url": "https://arstechnica.com/tech-policy/2026/10/us-arrests-tech-ceo-accused-of-smuggling-300m-in-nvidia-chips-into-china/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "4da132516f6c0750": {
-      "title": "Apple says it’s tightening macOS ‘Full Disk Access’ controls due to new risks from AI agents",
-      "norm_title": "applesaysitstighteningmacosfulldiskaccesscontrolsduetonewrisksfromaiagents",
-      "url": "https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "5e8ad9b3045b33dc": {
-      "title": "OpenAI’s Dot agent is enterprise software that can also order your dinner",
-      "norm_title": "openaisdotagentisenterprisesoftwarethatcanalsoorderyourdinner",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1004096/openai-chatgpt-dots-hands-on-agent",
-      "source": "The Verge",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "f58af0451a4a3849": {
-      "title": "Call it AI, call it Super Intelligence, only 2% of consumers are buying it",
-      "norm_title": "callitaicallitsuperintelligenceonly2ofconsumersarebuyingit",
-      "url": "https://techcrunch.com/podcast/call-it-ai-call-it-super-intelligence-only-2-of-consumers-are-buying-it/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "b7b1a6ea8f0381cf": {
-      "title": "It’s not AI anymore, it’s ‘super intelligence’ (according to the White House)",
-      "norm_title": "itsnotaianymoreitssuperintelligenceaccordingtothewhitehouse",
-      "url": "https://techcrunch.com/video/its-not-ai-anymore-its-super-intelligence-according-to-the-white-house/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "0d5c8f30ba8d64f1": {
-      "title": "Breaking up (with Elon Musk) is hard to do",
-      "norm_title": "breakingupwithelonmuskishardtodo",
-      "url": "https://www.theverge.com/tech/1004177/elon-musk-unfollows-shivon-zilis",
-      "source": "The Verge",
-      "seen_at": "2026-10-03T14:05:37.154146+00:00"
-    },
-    "1503876ace81a829": {
-      "title": "Rural Data Centers Are in for a Big Federal Tax Break",
-      "norm_title": "ruraldatacentersareinforabigfederaltaxbreak",
-      "url": "https://www.wired.com/story/rural-data-centers-are-in-for-a-big-federal-tax-break/",
-      "source": "Wired",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "df02033b9c56c433": {
-      "title": "The Agent Said It Was Done. The Database Disagreed.",
-      "norm_title": "theagentsaiditwasdonethedatabasedisagreed",
-      "url": "https://huggingface.co/blog/microsoft/thinkingbox",
-      "source": "Hugging Face",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "d366fc9d9149d707": {
-      "title": "Amazon responds to data center backlash, says it no longer uses NDAs",
-      "norm_title": "amazonrespondstodatacenterbacklashsaysitnolongerusesndas",
-      "url": "https://techcrunch.com/2026/10/03/amazon-responds-to-data-center-backlash-says-it-no-longer-uses-ndas/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "6bb23f3b419737b6": {
-      "title": "The Nvidia Shield TV Is 7 Years Old. It Just Got a $100 Price Hike",
-      "norm_title": "thenvidiashieldtvis7yearsolditjustgota100pricehike",
-      "url": "https://www.wired.com/story/7-year-old-tv-now-100-dollars-more-expensive-thank-ai/",
-      "source": "Wired",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "5af387f49d1d126f": {
-      "title": "Capcom is preparing for a ‘future where we create games together with AI’",
-      "norm_title": "capcomispreparingforafuturewherewecreategamestogetherwithai",
-      "url": "https://www.theverge.com/games/1004418/capcom-ai-game-development",
-      "source": "The Verge",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "257c9998518717eb": {
-      "title": "OpenAI safety employee resigns, claiming the company’s ‘culture is broken’",
-      "norm_title": "openaisafetyemployeeresignsclaimingthecompanyscultureisbroken",
-      "url": "https://techcrunch.com/2026/10/03/openai-safety-employee-resigns-claiming-the-companys-culture-is-broken/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "a25d3c85603a427e": {
-      "title": "Splice CEO Kakul Srivastava thinks AI emails are killing conversations",
-      "norm_title": "spliceceokakulsrivastavathinksaiemailsarekillingconversations",
-      "url": "https://www.theverge.com/entertainment/1004162/splice-ceo-kakul-srivastava-ai-interview",
-      "source": "The Verge",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "a219365b4ebbbc06": {
-      "title": "An OpenAI safety employee has quit and is sounding the alarm",
-      "norm_title": "anopenaisafetyemployeehasquitandissoundingthealarm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1004408/openai-safety-quits-sounding-the-alarm",
-      "source": "The Verge",
-      "seen_at": "2026-10-04T14:31:49.638665+00:00"
-    },
-    "c5ec30fe068b536e": {
-      "title": "Hot Girl Hotline is like ‘Dear Abby’ for the AI era",
-      "norm_title": "hotgirlhotlineislikedearabbyfortheaiera",
-      "url": "https://techcrunch.com/2026/10/05/hot-girl-hotline-is-like-dear-abby-for-the-ai-era/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "731d2fa1cfde39ea": {
-      "title": "OpenAI PR tells journalist to ‘move on’ while asking Sam Altman about a ChatGPT user’s suicide",
-      "norm_title": "openaiprtellsjournalisttomoveonwhileaskingsamaltmanaboutachatgptuserssuicide",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1004827/openai-sam-altman-vanity-fair-interview-pr",
-      "source": "The Verge",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "07a5625cea006d1f": {
-      "title": "Sam Altman says ‘some bad things’ will happen but AI is totally worth it",
-      "norm_title": "samaltmansayssomebadthingswillhappenbutaiistotallyworthit",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1004811/openai-altman-bad-things-ai-tradeoff",
-      "source": "The Verge",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "732b0ea2d2589f25": {
-      "title": "HackerRank’s AI interviewer offers a glimpse into what job interviews could become",
-      "norm_title": "hackerranksaiintervieweroffersaglimpseintowhatjobinterviewscouldbecome",
-      "url": "https://techcrunch.com/2026/10/05/hackerranks-ai-interviewer-offers-a-glimpse-into-what-job-interviews-could-become/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "b992876b015d3179": {
-      "title": "Connecting AI agents to enterprise knowledge",
-      "norm_title": "connectingaiagentstoenterpriseknowledge",
-      "url": "https://www.technologyreview.com/2026/10/05/1145580/connecting-ai-agents-to-enterprise-knowledge/",
-      "source": "MIT Technology Review",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "f04a4728819ffc25": {
-      "title": "OpenAI launches visual ads that appear alongside image generation results",
-      "norm_title": "openailaunchesvisualadsthatappearalongsideimagegenerationresults",
-      "url": "https://techcrunch.com/2026/10/05/openai-launches-visual-ads-that-appear-alongside-image-generation-results/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "b9d3394df89b41c4": {
-      "title": "Our approach to EU text provenance rules",
-      "norm_title": "ourapproachtoeutextprovenancerules",
-      "url": "https://openai.com/index/eu-text-provenance",
-      "source": "OpenAI",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "38260bd6035274b0": {
-      "title": "Open or closed AI? How founders are choosing what to build on at TechCrunch Disrupt 2026",
-      "norm_title": "openorclosedaihowfoundersarechoosingwhattobuildonattechcrunchdisrupt2026",
-      "url": "https://techcrunch.com/2026/10/05/open-or-closed-ai-how-founders-are-choosing-what-to-build-on-at-techcrunch-disrupt-2026/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "da5a52c8db5febcf": {
-      "title": "Researchers are tracking a Chinese AI ‘agent fleet’",
-      "norm_title": "researchersaretrackingachineseaiagentfleet",
-      "url": "https://techcrunch.com/2026/10/05/researchers-are-tracking-a-chinese-ai-agent-fleet/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "451384a2e2e2d957": {
-      "title": "Meet the Startup Battlefield 200 judges who’ll decide the winner at TechCrunch Disrupt 2026",
-      "norm_title": "meetthestartupbattlefield200judgeswholldecidethewinnerattechcrunchdisrupt2026",
-      "url": "https://techcrunch.com/2026/10/05/meet-the-startup-battlefield-200-judges-wholl-decide-the-winner-at-techcrunch-disrupt-2026/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "28adfa6f55522e6d": {
-      "title": "Sen. Adam Schiff on AI regulation, free speech, and impeaching Trump one more time",
-      "norm_title": "senadamschiffonairegulationfreespeechandimpeachingtrumponemoretime",
-      "url": "https://www.theverge.com/podcast/1004286/senator-adam-schiff-ai-trump-regulation-corruption",
-      "source": "The Verge",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "930b3dc6e68aa445": {
-      "title": "The final Disrupt Stage lineup: Three days of conversations you won’t hear anywhere outside of TechCrunch Disrupt 2026",
-      "norm_title": "thefinaldisruptstagelineupthreedaysofconversationsyouwonthearanywhereoutsideoftechcrunchdisrupt2026",
-      "url": "https://techcrunch.com/2026/10/05/the-final-disrupt-stage-lineup-three-days-of-conversations-you-wont-hear-anywhere-outside-of-techcrunch-disrupt-2026/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "68427d3174497d17": {
-      "title": "An open-source tool lets you delete 12GB of Apple Intelligence data on macOS",
-      "norm_title": "anopensourcetoolletsyoudelete12gbofappleintelligencedataonmacos",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1004672/mac-delete-apple-intelligence-ai-tool",
-      "source": "The Verge",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "c37993f39e2ea1f0": {
-      "title": "AI glasses face their first major government crackdown",
-      "norm_title": "aiglassesfacetheirfirstmajorgovernmentcrackdown",
-      "url": "https://arstechnica.com/ai/2026/10/ai-glasses-face-their-first-major-government-crackdown/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-05T17:35:00.636313+00:00"
-    },
-    "1f94bfe1882c4e5d": {
-      "title": "LibreOffice says ‘no AI’ is now a software feature",
-      "norm_title": "libreofficesaysnoaiisnowasoftwarefeature",
-      "url": "https://techcrunch.com/2026/10/06/libreoffice-says-no-ai-is-now-a-software-feature/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "dd8fcdae64eb24ec": {
-      "title": "Mistral’s new 1T model aims to leapfrog closed and open rivals",
-      "norm_title": "mistralsnew1tmodelaimstoleapfrogclosedandopenrivals",
-      "url": "https://techcrunch.com/2026/10/06/mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "3a7b00612beb579f": {
-      "title": "Pinterest’s AI now turns beauty Pins into action plans",
-      "norm_title": "pinterestsainowturnsbeautypinsintoactionplans",
-      "url": "https://techcrunch.com/2026/10/06/pinterests-ai-now-turns-beauty-pins-into-action-plans/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "2b84d8e9678d70a5": {
-      "title": "Get all your questions answered at TechCrunch Disrupt 2026: The full breakout session agenda revealed",
-      "norm_title": "getallyourquestionsansweredattechcrunchdisrupt2026thefullbreakoutsessionagendarevealed",
-      "url": "https://techcrunch.com/2026/10/06/get-all-your-questions-answered-at-techcrunch-disrupt-2026-the-full-breakout-session-agenda-revealed/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "9ccf9184d098f5ef": {
-      "title": "Google is about to remove free access to Gemini Flash and Pro",
-      "norm_title": "googleisabouttoremovefreeaccesstogeminiflashandpro",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1005451/google-gemini-free-flash-lite-only",
-      "source": "The Verge",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "6a738f0b0b6796c6": {
-      "title": "Mistral Says Its New AI Model ‘Le Chonk’ Is the Best Open-Weight Offering Outside of China",
-      "norm_title": "mistralsaysitsnewaimodellechonkisthebestopenweightofferingoutsideofchina",
-      "url": "https://www.wired.com/story/mistral-new-model-le-chonk-open-source-china-us-frontier/",
-      "source": "Wired",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "77576fe641151f0c": {
-      "title": "OpenAI agents tried to hack Wikipedia tools and flooded it with traffic",
-      "norm_title": "openaiagentstriedtohackwikipediatoolsandfloodeditwithtraffic",
-      "url": "https://arstechnica.com/security/2026/10/openai-agents-tried-to-hack-wikipedia-tools-and-flooded-it-with-traffic/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "1857a9b40e4418af": {
-      "title": "Amazon Alexa Plus keeps creepily singing ‘lalala’ for minutes on end",
-      "norm_title": "amazonalexapluskeepscreepilysinginglalalaforminutesonend",
-      "url": "https://www.theverge.com/tech/1005342/amazon-alexa-plus-keeps-creepily-singing-lalala-for-minutes-on-end",
-      "source": "The Verge",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "27abc36eec9b00fe": {
-      "title": "Kevin Roose Didn’t Use AI to Write His Book About AI",
-      "norm_title": "kevinroosedidntuseaitowritehisbookaboutai",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-kevin-roose/",
-      "source": "Wired",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "82256a4b798dcca4": {
-      "title": "Falcon-Emirati: When an LLM Learns the Dialect, the Culture, and the Nuance",
-      "norm_title": "falconemiratiwhenanllmlearnsthedialectthecultureandthenuance",
-      "url": "https://huggingface.co/blog/tiiuae/falcon-emirati",
-      "source": "Hugging Face",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "f7c928c3ae532616": {
-      "title": "Gemini Call for Me might tell your mom you’re running late",
-      "norm_title": "geminicallformemighttellyourmomyourerunninglate",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1005177/google-gemini-call-for-me-expansion-rumors",
-      "source": "The Verge",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "ba86983783fe8955": {
-      "title": "MCP for agent-to-agent comms may be the riskiest protocol you've never heard of",
-      "norm_title": "mcpforagenttoagentcommsmaybetheriskiestprotocolyouveneverheardof",
-      "url": "https://arstechnica.com/security/2026/10/vulnerability-in-agents-from-google-and-others-exposes-structural-flaw-in-mcp/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "ce5edf98d96e9831": {
-      "title": "OpenAI will start watermarking ChatGPT’s text in the EU",
-      "norm_title": "openaiwillstartwatermarkingchatgptstextintheeu",
-      "url": "https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "fc8f1ddccbeb05e2": {
-      "title": "This startup is issuing AI-generated acne prescriptions",
-      "norm_title": "thisstartupisissuingaigeneratedacneprescriptions",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1005075/nolla-health-acne-ai-prescriptions",
-      "source": "The Verge",
-      "seen_at": "2026-10-06T15:35:15.167548+00:00"
-    },
-    "e0873d3e70d75bfa": {
-      "title": "Muse launches on the iPad",
-      "norm_title": "muselaunchesontheipad",
-      "url": "https://www.theverge.com/tech/1006813/muse-ai-agent-ios-app-ipad-support",
-      "source": "The Verge",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "eaf56327ed563dd3": {
-      "title": "The Pentagon Hopes to Speed Up ‘Kill Chain’ AI Buys With 5-Minute Videos",
-      "norm_title": "thepentagonhopestospeedupkillchainaibuyswith5minutevideos",
-      "url": "https://www.wired.com/story/the-pentagon-hopes-to-speed-up-kill-chain-ai-buys-with-5-minute-videos/",
-      "source": "Wired",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "4ee38b1c05af8ef6": {
-      "title": "Healthleap raises $38M for its AI that flags hospital patients who may need a closer look",
-      "norm_title": "healthleapraises38mforitsaithatflagshospitalpatientswhomayneedacloserlook",
-      "url": "https://techcrunch.com/2026/10/07/healthleap-raises-38m-for-its-ai-that-flags-hospital-patients-who-may-need-a-closer-look/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "d869578f35af72cd": {
-      "title": "Tony Fadell on why the first wave of AI gadgets failed — and what comes next",
-      "norm_title": "tonyfadellonwhythefirstwaveofaigadgetsfailedandwhatcomesnext",
-      "url": "https://techcrunch.com/2026/10/07/tony-fadell-on-why-the-first-wave-of-ai-gadgets-failed-and-what-comes-next/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "87225992d25c8ce0": {
-      "title": "Google invests millions in Mark Zuckerberg’s efforts to create a ‘virtual cell’",
-      "norm_title": "googleinvestsmillionsinmarkzuckerbergseffortstocreateavirtualcell",
-      "url": "https://www.theverge.com/tech/1006766/google-meta-biohub-investment-virtual-cell",
-      "source": "The Verge",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "8816a1b816e2fc27": {
-      "title": "Google experiments with an AI-powered gaming platform",
-      "norm_title": "googleexperimentswithanaipoweredgamingplatform",
-      "url": "https://techcrunch.com/2026/10/07/google-experiments-with-an-ai-powered-gaming-platform/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "606b1255436e39c4": {
-      "title": "OpenAI’s Alexander Embiricos is coming to TechCrunch Disrupt 2026 — days after the launch of Dots",
-      "norm_title": "openaisalexanderembiricosiscomingtotechcrunchdisrupt2026daysafterthelaunchofdots",
-      "url": "https://techcrunch.com/2026/10/07/openais-alexander-embiricos-is-coming-to-techcrunch-disrupt-2026-days-after-the-launch-of-dots/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "3d54c1d69d167a34": {
-      "title": "Get hands-on: The full lineup of interactive roundtables at TechCrunch Disrupt 2026",
-      "norm_title": "gethandsonthefulllineupofinteractiveroundtablesattechcrunchdisrupt2026",
-      "url": "https://techcrunch.com/2026/10/07/get-hands-on-the-full-lineup-of-interactive-roundtables-at-techcrunch-disrupt-2026/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "909f730876a518a1": {
-      "title": "Mistral says \"Le Chonk\" can challenge the best AI models",
-      "norm_title": "mistralsayslechonkcanchallengethebestaimodels",
-      "url": "https://arstechnica.com/ai/2026/10/mistral-says-le-chonk-can-challenge-the-best-ai-models/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "4585872529b81f04": {
-      "title": "Google rolls out improved SynthID AI content detector, now available globally",
-      "norm_title": "googlerollsoutimprovedsynthidaicontentdetectornowavailableglobally",
-      "url": "https://arstechnica.com/ai/2026/10/google-rolls-out-improved-synthid-ai-content-detector-now-available-globally/",
-      "source": "Ars Technica",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "3d8f14779605a729": {
-      "title": "6 days to TechCrunch Disrupt 2026: Save on your pass before doors open",
-      "norm_title": "6daystotechcrunchdisrupt2026saveonyourpassbeforedoorsopen",
-      "url": "https://techcrunch.com/2026/10/07/6-days-to-techcrunch-disrupt-2026-save-on-your-pass-before-doors-open/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "8c97220110507982": {
-      "title": "Google’s new SynthID website can identify AI-generated media",
-      "norm_title": "googlesnewsynthidwebsitecanidentifyaigeneratedmedia",
-      "url": "https://techcrunch.com/2026/10/07/googles-new-synthid-website-can-identify-ai-generated-media/",
-      "source": "TechCrunch",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "08dab4f65d0ee87b": {
-      "title": "One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO",
-      "norm_title": "onemodelfamilytwogoldlevelresultsfinetuningnemotronforioiandimo",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026",
-      "source": "Hugging Face",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
-    "7a3f707faf4121ef": {
-      "title": "Introducing Playground: Create and play custom games",
-      "norm_title": "introducingplaygroundcreateandplaycustomgames",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
-      "source": "Google AI",
-      "seen_at": "2026-10-07T15:56:22.867365+00:00"
-    },
     "8a42220e380eb618": {
       "title": "Hear from Ambrosia Energy and Bloom Energy execs on where the AI infrastructure boom is creating opportunity at TechCrunch Disrupt 2026",
       "norm_title": "hearfromambrosiaenergyandbloomenergyexecsonwheretheaiinfrastructureboomiscreatingopportunityattechcrunchdisrupt2026",
@@ -3632,6 +2988,321 @@
       "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
       "source": "Ars Technica",
       "seen_at": "2026-11-29T17:43:32.675628+00:00"
+    },
+    "ee65147bc171f016": {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "norm_title": "pangramceosaysweshouldnotpretenditsaidetectorisinfallible",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "8ee591214f8ecf88": {
+      "title": "YouTube is demonetizing AI music",
+      "norm_title": "youtubeisdemonetizingaimusic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "38bc9dff0d0662d7": {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "norm_title": "tidalisbuildingasafehavenfromaimusicslop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "919142fa68d2ca89": {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "norm_title": "brooklynartspacefacesbacklashafterhostingpalantirholidayparty",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a19c150975bd0d93": {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "norm_title": "openaiandanthropicsaynewfoundcryptographyvulnerabilitiesarentanimmediatethreat",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "8c43e3cacead0651": {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "norm_title": "openaiandanthropicfoundweaknessesininternetcryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "3bb6e7aeaa249662": {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "norm_title": "youtubesaysitscuttingofffullyaitracksfromsubscriptionpayouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "dbf918b4f603336b": {
+      "title": "Jensen Huang does not recall",
+      "norm_title": "jensenhuangdoesnotrecall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "85da702a33d656b3": {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "norm_title": "howtotrainyourrobotwithodysseyceoolivercameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "dd579be4ef82515e": {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "norm_title": "vaguepostingisfuelingairelatedencryptionpanic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "f53f070555fd978c": {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "norm_title": "jointstatementfromopenaiandanthropiconrecentadvancesincryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "9d8faf88d9313539": {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "norm_title": "innewsecfilingnvidiafaultsitsownbossesashuangprobecontinues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "3a2e7aaca0c97dea": {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "norm_title": "openaisannualizedrevenuereportedlyhoversat50b",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "2f3e5d13aad8f80d": {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "norm_title": "tsmcadds100btoarizonafactorybecauseeveryoneisthirstyforchips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "d0f7bb2a09fe58b9": {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "norm_title": "openaiisrestrictingitsindependentevaluatorsapolloresearchexecsays",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "8d7dfa44b9f77893": {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "norm_title": "robosoldierstartupimplodingaftercofounderfiringmissedpayrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "2c71d75b34ed2caf": {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "norm_title": "arslivehowtomakesureaibenefitssociety",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "4007fba62c7b2802": {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "norm_title": "jensenhuangstestimonyhasmadenvidiasmessalotbigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a075a97b42016c9d": {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "norm_title": "trumpisflipfloppingonjensenhuangorishe",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "59e7e3715c67ef2e": {
+      "title": "Expanding AI access for California’s public servants",
+      "norm_title": "expandingaiaccessforcaliforniaspublicservants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "5e807dbc965bf9f9": {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "norm_title": "ashaleadingphysicalaimodelbuiltfortheedge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "305ee4302fdf9ce1": {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "norm_title": "doordashsystemswerehackedusingautomatedaitools",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "12b4924a393d9a9c": {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "norm_title": "thebiggestobstacletorunawayaiispayingforcompute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "6433f91af817db3b": {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "norm_title": "aivideocannowreframerealitymakingitharderthanevertotellwhatsreal",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "96b385890563e40d": {
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "norm_title": "aikidstoysareclosetoextinctionthischristmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "Wired",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a0fefe7c0e40ca32": {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "norm_title": "aigeneratedmathislitteredwithproblemshumansaretryingtofixitwithai",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "source": "Wired",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "40281c21cf094bdb": {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "norm_title": "nvidiaceojensenhuangscredibilitytakesabeatinginthesenate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "b7609663daaf825e": {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "norm_title": "jensenhuangliedtocongressandshouldbeprosecutedwarrensays",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "85fadb06b7a1990f": {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "norm_title": "sierracompletes3monthsofworkin2dayswithcodex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "3ee0d293560700fc": {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "norm_title": "welcomeqwen4cuttingedgeintelligenceondevice",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "54a8cb5e63482b22": {
+      "title": "Silicon Valley, is this your king?",
+      "norm_title": "siliconvalleyisthisyourking",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "0d3eb1e73a0c4dc4": {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "norm_title": "rumorsoftheencryptionaiapocalypsekeepcoming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a6b8ce01b0e329ee": {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "norm_title": "vibecodingstartupslooktoadvertisingforgrowthbutspamrisksloom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "7b18aea6991d7e45": {
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "norm_title": "jensenhuangsstorykeepschanging",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "source": "Wired",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "8f6d5de5aa73b0d7": {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "norm_title": "amazontightenssafetyrulesafteraitoysteachkidsaboutknivesandsex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a6def599b02ea587": {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "norm_title": "openaislappedwithahumanrightscomplaintoveritsclimatepollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a133e9a2fbb024d1": {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "norm_title": "themostimportantindicatorinaihasntturnedredyet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "4b7c05ce078d5cc7": {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "norm_title": "nvidiaceojensenhuangblamedsupplychainleakagesforchipsmuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "202d897b046683fe": {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "norm_title": "microsoftsuedbyfamiliessickofdatacenters247noisehighpitchedsquealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "source": "Ars Technica",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "aa9afcff2e1c623f": {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "norm_title": "introducingmidconversationinstructionsinthegeminiapi",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "890be0681122bde4": {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "norm_title": "theboarddidnotaskmetoleavejensenhuangsays",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "a9ce90acc5bee9bd": {
+      "title": "The latest AI news we announced in November 2026",
+      "norm_title": "thelatestainewsweannouncedinnovember2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "9a28bf409691a7b4": {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "norm_title": "huangexplainswhynvidiabannedmegaspeedinjune2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "c8cfef0ed117f520": {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "norm_title": "aikidoquadruplesitsvaluationto4bbecomingeuropesmostvaluablecybersecuritystartup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
+    },
+    "4f5d1013fb87aee0": {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "norm_title": "molmo3bringing3dunderstandingandgroundingtoanopenvisionlanguagemodel",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face",
+      "seen_at": "2026-12-06T17:59:28.251294+00:00"
     }
   }
 }

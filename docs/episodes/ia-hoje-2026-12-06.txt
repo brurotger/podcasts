@@ -1,0 +1,277 @@
+ANA: Olá, ouvinte! Bem-vindo ao I A Hoje, o resumo semanal em que a gente conversa sobre o que realmente importou no mundo da inteligência artificial. Nesta semana, de trinta de novembro a seis de dezembro de dois mil e vinte e seis. Eu sou a Ana, e está aqui comigo o Marcos. Fala, Marcos!
+
+MARCOS: Oi, Ana! Oi, pessoal! Semana pesada. Teve criptografia supostamente quebrada, teve depoimento no Senado, teve música feita por máquina sendo expulsa das plataformas.
+
+ANA: E eu quero entender cada uma direito, viu? Sem manchete solta. Vamos começar pelo assunto que mais gerou boato: a tal da criptografia.
+
+MARCOS: Boa. Vamos lá. Primeiro, o que é criptografia, rapidinho. É a matemática que embaralha as suas informações pra ninguém conseguir ler no meio do caminho. Está no cadeado do navegador, no aplicativo de banco, no WhatsApp e no Bitcoin.
+
+ANA: Ou seja, está em tudo.
+
+MARCOS: Em tudo. Então, o que aconteceu? A OpenAI e a Anthropic divulgaram uma nota conjunta. A própria OpenAI publicou no blog dela. Elas dizem que, separadamente, cada uma identificou fraquezas em parte da criptografia usada na internet. Segundo o The Verge, essas falhas estão, nas palavras deles, embutidas na matemática dos sistemas atuais. Não é um errinho de programação que se conserta com atualização.
+
+ANA: Calma. Isso soa como o fim do mundo.
+
+MARCOS: Soa mesmo, e foi o que aconteceu nas redes. Mas olha o resto da nota. As empresas dizem que avisaram o governo americano imediatamente. Reconheceram que eram as tais empresas de fronteira citadas num alerta anterior. E apoiam que todo mundo adote mais rápido os padrões de criptografia pós-quântica do NIST, que é o instituto de padrões dos Estados Unidos. E detalhe importante: segundo a nota, esses padrões não são afetados pelas fraquezas.
+
+ANA: Então já existe a solução pronta?
+
+MARCOS: Existe o substituto padronizado, sim. O desafio é trocar. Pense num prédio inteiro que precisa trocar a fechadura de todas as portas. A fechadura nova já existe, mas são milhões de portas.
+
+ANA: E por que a gente ficou sabendo disso com tanto pânico? Porque eu vi gente falando que o Bitcoin estava acabado.
+
+MARCOS: Aí entra o The Verge, que fez uma matéria sobre os rumores. O CEO da Cloudflare, Matthew Prince, escreveu no X pra não ignorar nem subestimar. Um post popular dizia que provavelmente era o fim do Bitcoin. E um grupo de grandes empresas de tecnologia pediu padrões mais avançados o quanto antes. Ou seja, tinha gente séria alertando, só que de forma vaga.
+
+ANA: E essa vagueza fez diferença?
+
+MARCOS: Fez toda. A Wired publicou uma matéria chamada "Vagueposting", que é aquele hábito de soltar frase misteriosa sem explicar. Segundo a Wired, uma semana de declarações confusas, especulação enganosa e silêncio pouco útil de vozes importantes deixou todo mundo achando que a criptografia estava quebrada. E a conclusão deles é clara: não está.
+
+ANA: Então qual é o tamanho real da coisa? Hype ou real?
+
+MARCOS: As duas coisas, Ana. O TechCrunch contou que a nota conjunta chegou depois de uma pesquisa que, aparentemente, disparou alarmes em agências federais de segurança. E a mensagem das empresas é que as descobertas não são uma ameaça imediata. Minha leitura: o fato novo é real e importante. Duas empresas de IA, trabalhando separadas, acharam fraquezas matemáticas. Isso mostra que a IA está ficando boa em achar buraco em coisa que humanos estudaram por décadas. Só que não é "internet quebrada hoje".
+
+ANA: E o que o ouvinte faz com isso?
+
+MARCOS: Na prática, nada de pânico. Mantenha os aplicativos atualizados e, quando seu banco ou seu mensageiro anunciarem migração pra criptografia pós-quântica, é uma boa notícia. Quem deve ficar mais atento é quem guarda segredos por muitos anos, como governos e empresas de saúde.
+
+ANA: Confesso que fico mais incomodada com a parte de a IA estar achando falhas assim. Mas faz sentido ter sido divulgado direito.
+
+MARCOS: Faz. E repare que divulgar com cuidado, primeiro ao governo e depois ao público, é o jeito certo. A bagunça veio do intervalo entre o alerta e a explicação.
+
+ANA: Beleza. Agora, o assunto que ocupou metade das manchetes: Jensen Huang, o CEO da Nvidia, no Senado americano. Marcos, me explica o que rolou, porque eu perdi o fio.
+
+MARCOS: Vamos por partes. O Jensen Huang foi chamado pelo Comitê Bancário do Senado, numa audiência de dois dias. O tema central é contrabando de chips de IA pra China. Os Estados Unidos restringem a venda dos chips mais avançados pra lá, e a suspeita é que muitos chips foram parar lá do mesmo jeito, passando por intermediários.
+
+ANA: E a Nvidia seria cúmplice?
+
+MARCOS: Essa é a pergunta. Segundo o TechCrunch, Huang disse no Senado que o problema são "vazamentos" na cadeia de fornecimento. Ele explicou que a Nvidia não consegue rastrear de forma confiável os chips se os clientes revendem. É a defesa de quem vende o produto: eu entreguei pra um cliente, o que ele fez depois não controlo.
+
+ANA: Faz algum sentido, né? Se eu vendo uma bicicleta e você revende, não tenho como saber.
+
+MARCOS: Até faz. Só que a bicicleta não tem restrição de exportação, e a Nvidia sabe exatamente quem comprou. Essa é a fragilidade. E tem um caso específico que apareceu: a Megaspeed, operadora de data centers da Malásia. O TechCrunch contou que Huang explicou aos parlamentares que a Nvidia parou de fornecer chips pra Megaspeed em junho de dois mil e vinte e cinco, depois que a empresa resistiu a deixar a Nvidia inspecionar os equipamentos, por causa da preocupação com contrabando.
+
+ANA: Então eles cortaram o cliente. Isso parece bom pra Nvidia.
+
+MARCOS: Parece, num primeiro momento. Mas aí começa a parte complicada. O TechCrunch também relatou que senadores dos dois partidos questionaram a credibilidade do Huang. Falaram do contrabando, da relação dele com o Trump e de um caso extraconjugal dele com uma ex-executiva da Megaspeed.
+
+ANA: Espera, como é que é?
+
+MARCOS: Pois é. E tem mais. Em outra matéria, o TechCrunch diz que Huang testemunhou que renunciou a um cargo na Nvidia porque violou o código de conduta da empresa ao ter um caso com uma funcionária sênior. E ele insistiu que o conselho não pediu pra ele sair. O resumo que a gente tem não deixa totalmente claro qual cargo ele deixou, então vale conferir os detalhes nas matérias originais.
+
+ANA: Então o cara que está depondo sobre contrabando também está explicando relacionamento com gente ligada ao cliente que foi banido por suspeita de contrabando.
+
+MARCOS: Exatamente. É isso que tornou a audiência tão ruim pra ele. E a conta do TechCrunch é quase cômica: Huang disse "eu não me lembro" cento e trinta e oito vezes e "eu não sei" cento e vinte e duas vezes durante o depoimento a portas fechadas.
+
+ANA: Duzentas e sessenta vezes?
+
+MARCOS: Duzentas e sessenta no total. Um jeito de dizer: pra cada uma dessas vezes, uma pergunta sem resposta.
+
+ANA: E ele é o CEO da empresa mais valiosa do mundo, né? Ele não deveria saber das coisas?
+
+MARCOS: É o argumento de quem criticou. O colunista do The Verge escreveu um texto bem ácido, chamado "Silicon Valley, is this your king?", dizendo que ouviu de muito entusiasta de IA que o Huang era um gênio indispensável, ferozmente competente, que fechou acordos de cadeia de suprimentos que ninguém mais conseguiria. E o que viu no Senado, segundo ele, foi bem diferente. É opinião, claro, mas representa o clima.
+
+ANA: E a Wired?
+
+MARCOS: A Wired diz que a história do Huang "continua mudando". Ele passou três horas na quinta-feira tentando convencer os senadores de que não é nem desonesto, nem perigosamente ingênuo. E o problema é que as duas opções são ruins pra quem dirige a Nvidia: ou ele sabia e escondeu, ou não sabia e deveria saber.
+
+ANA: Boa. E a política? O Trump entrou nisso?
+
+MARCOS: Entrou. Segundo o The Verge, na sexta de manhã, depois dos dois dias de audiência, Trump disse a jornalistas que saiu com a impressão de que não houve "nada criminal, certamente". Mas um dia antes, ele tinha dito ao New York Times uma frase mais dura, que o resumo corta no meio, falando sobre republicanos. Por isso a pergunta do título: ele está mudando de lado ou não? Por enquanto, está sustentando o Huang.
+
+ANA: E do outro lado?
+
+MARCOS: A senadora Elizabeth Warren, a democrata de maior posição na comissão, disse que Huang mentiu ao Congresso e deveria ser processado. O TechCrunch conta que ela falou em conversar com colegas sobre encaminhar o caso ao Departamento de Justiça pra uma possível ação criminal. Mentir ao Congresso é crime nos Estados Unidos. Mas calma: falar em encaminhar não é o mesmo que acusar formalmente.
+
+ANA: E o impacto pra empresa? Porque tem a questão do balanço, certo?
+
+MARCOS: Tem. O TechCrunch noticiou que a Nvidia atrasou o relatório trimestral dela. E, num documento novo enviado à SEC, que é a comissão de valores mobiliários dos Estados Unidos, a empresa explicou o atraso apontando um problema no que chamou de "tom no topo". É um termo de governança: o exemplo de conduta que vem da liderança. Ou seja, a Nvidia culpou os próprios chefes. Isso é raro. E a investigação sobre o Huang segue.
+
+ANA: Isso é seríssimo, né? Uma empresa dizendo, num documento oficial, que a liderança deu o tom errado.
+
+MARCOS: É. E o TechCrunch resumiu bem: Huang foi ao Capitólio pra encerrar a história do contrabando e conseguiu o efeito oposto. A bagunça da Nvidia ficou maior.
+
+ANA: Mas e o mercado? A Nvidia vai desabar?
+
+MARCOS: Aí tem um sinal interessante, que o TechCrunch trouxe em outra matéria. Ele chamou de o indicador mais importante da IA que ainda não ficou vermelho: o preço de aluguel de GPUs. GPU é o chip que treina e roda os modelos. O preço desse aluguel está estável, enquanto o mercado avalia a situação da Nvidia.
+
+ANA: E por que isso é um bom termômetro?
+
+MARCOS: Porque aluguel de GPU é a demanda real, sem opinião. Se o preço estivesse caindo, significaria sobra de chip, ou seja, as empresas estariam gastando menos. Estável diz que, por enquanto, a fome por computação continua. O escândalo é de governança, não de demanda.
+
+ANA: Então o negócio está bem, o chefe é que está mal.
+
+MARCOS: Por enquanto, é isso. Mas se investidores perderem a confiança na gestão, isso pode mudar.
+
+ANA: Falando em fome por chips, teve notícia de fábrica também, né?
+
+MARCOS: Teve. O TechCrunch informou que a TSMC, a maior fabricante de chips do mundo, vai colocar mais cem bilhões de dólares na fábrica nova dela no Arizona. A manchete brinca que todo mundo está com sede de chips.
+
+ANA: Cem bilhões de dólares a mais? Isso é quanto?
+
+MARCOS: É mais do que o orçamento anual de muitos países. E é um adicional, em cima do que já tinha sido prometido. A leitura é que a demanda por chips de IA ainda é tão grande que vale construir muito mais, e fazer isso dentro dos Estados Unidos reduz a dependência de Taiwan.
+
+ANA: E aqui a parte meio inesperada que eu vi: o que impede a IA de sair do controle seria... o custo da computação?
+
+MARCOS: Ah, essa matéria é divertida. O TechCrunch escreveu que um obstáculo surpreendentemente banal pode estar impedindo agentes de IA de se espalharem sem controle: achar e pagar a computação de que precisam pra sobreviver. Um agente autônomo precisa de servidor, e servidor tem fatura.
+
+ANA: Ou seja, o vilão de filme de ficção científica esbarra no cartão de crédito.
+
+MARCOS: Exatamente. Eu acho a ideia interessante, mas não relaxaria. Computação fica mais barata com o tempo, e alguém sempre pode pagar por um agente. Mas é um lembrete de que o mundo físico, energia e dinheiro, limita muito mais do que o cinema sugere.
+
+ANA: E o mundo físico também cobra do lado de quem mora perto dos data centers, né?
+
+MARCOS: Cobra. O Ars Technica contou que famílias de Nova Jersey processaram a Microsoft por causa de um data center ligado à empresa. A reclamação é o barulho vinte e quatro horas por dia, com um chiado agudo, e o processo diz que isso está destruindo a vida das crianças. É um alegação do processo, ainda a ser provada. Mas é o outro lado dos cem bilhões da TSMC: toda essa infraestrutura tem vizinho.
+
+ANA: E teve uma queixa maior ainda, até na ONU.
+
+MARCOS: Teve. O The Verge noticiou que a OpenAI recebeu uma queixa formal no Conselho de Direitos Humanos da ONU. A acusação é que a empresa não toma medidas adequadas pra prevenir ou mitigar danos aos direitos humanos causados pelos efeitos climáticos dos data centers famintos por energia. É uma denúncia, não uma decisão. Mas mostra o debate migrando de "é caro" pra "é um problema de direitos".
+
+ANA: Mudando de ângulo: como está a OpenAI financeiramente? Porque a gente vê tanto dinheiro entrando.
+
+MARCOS: O TechCrunch reportou que a receita anualizada da OpenAI está em torno de cinquenta bilhões de dólares. Receita anualizada é pegar o ritmo recente e multiplicar pra um ano. Só que, segundo o relato, ela ficou estagnada no trimestre.
+
+ANA: Estagnada? Com tanto hype?
+
+MARCOS: Calma, tem contexto. A própria empresa disse que teve um problema de cobrança com seus dois novos modelos de fronteira, o que pode ter distorcido o número. E a receita de publicidade pode estar melhorando. Então não dá pra cravar que o crescimento parou. Mas a palavra "estagnada" aparecer ao lado de cinquenta bilhões é um sinal de que a curva fácil acabou.
+
+ANA: E publicidade na OpenAI? Isso é novo pra mim.
+
+MARCOS: É uma mudança de estratégia importante. Por muito tempo a receita era assinatura e uso por API. Anúncio é outra lógica, a do Google e do Facebook. Se funcionar, muda o que o ChatGPT é: de assistente pago pra mídia gratuita financiada por anunciante. E isso levanta a pergunta de quanto a resposta pode ser influenciada.
+
+ANA: Aliás, anúncio apareceu em outra notícia, a dos vibe-coding.
+
+MARCOS: Apareceu. Vibe coding é aquele jeito de criar aplicativo conversando com a IA, sem escrever código à mão. O TechCrunch contou que a Emergent, apoiada pelo Google, e a Replit estão integrando o Google Ads às plataformas delas, pra que os usuários atraiam clientes pros apps que criaram. A ideia é boa: você cria o app e já anuncia. O risco, que a matéria destaca, é spam. Se qualquer pessoa cria dez apps por dia e anuncia todos, a internet enche de lixo.
+
+ANA: Lixo gerado por IA e impulsionado por anúncio. Bonito.
+
+MARCOS: Pois é. Mas a empresa ganha com isso, e por isso o incentivo existe.
+
+ANA: Ainda sobre a OpenAI, teve uma notícia sobre avaliadores independentes.
+
+MARCOS: Teve, e achei a mais importante pra quem se preocupa com segurança. O TechCrunch contou que a OpenAI criou um piloto pra receber avaliadores independentes dentro do laboratório dela. Avaliador independente é quem testa o modelo pra ver se ele mente, engana ou faz algo perigoso, sem ser funcionário. Só que um executivo da Apollo Research, uma dessas organizações, disse que a OpenAI está restringindo esses avaliadores, e o piloto já enfrenta reclamações.
+
+ANA: Por que isso importa?
+
+MARCOS: Porque uma auditoria só vale se o auditor tiver acesso. Imagina um fiscal sanitário que só pode olhar a cozinha pela janela. A OpenAI não disse, pelo que o resumo mostra, que está escondendo algo. Mas a reclamação vem de quem faz o trabalho, e isso merece atenção.
+
+ANA: E teve acordo com governo também, certo?
+
+MARCOS: Teve. A OpenAI anunciou que agências estaduais e municipais elegíveis da Califórnia podem contratar o ChatGPT Enterprise sem taxa mensal de plataforma por usuário e com cinquenta por cento de desconto no uso. É uma estratégia clássica: entrar no setor público com preço baixo. Se milhares de servidores passam a depender da ferramenta, depois é difícil sair.
+
+ANA: E os casos de empresas usando de verdade?
+
+MARCOS: A OpenAI publicou um caso de cliente: a Sierra, que faz agentes de atendimento, disse que fez três meses de trabalho em dois dias com o Codex, que é o assistente de programação da OpenAI. Eles construíram uma plataforma interna que ajuda funcionários a achar respostas, se preparar pra reuniões e entregar código. Atenção: é um caso publicado pela própria fornecedora. É marketing. Três meses em dois dias provavelmente compara uma estimativa com o resultado, e o número exato eu pegaria com cautela. Mas o tipo de uso, agente de código acelerando ferramenta interna, é bem real.
+
+ANA: Agora, uma pergunta que muita gente faz: tem como saber se um texto foi escrito por IA?
+
+MARCOS: Essa vem direto. O TechCrunch entrevistou o CEO da Pangram, Max Spero. A Pangram é uma startup de detector de IA. E o próprio Spero disse que é um erro tratar a ferramenta dele como infalível.
+
+ANA: O dono do detector dizendo que o detector erra.
+
+MARCOS: Isso, e acho honesto. Detectores trabalham com probabilidade. Dizem "provavelmente é IA", não "é IA". O problema é quando um professor ou um empregador usa o resultado como prova e acusa alguém. Um falso positivo pode arruinar a reputação de um aluno.
+
+ANA: Então eu não devo confiar?
+
+MARCOS: Use como indício, nunca como veredito. E o assunto se liga com outra matéria, a do The Verge, sobre vídeo.
+
+ANA: Fala dessa, que parece assustadora.
+
+MARCOS: O The Verge descreve uma mudança. Vídeo de IA antes era totalmente inventado. Agora as ferramentas mais novas usam filmagem real como âncora e geram a partir dela. Você vê pessoas reais, mas de ângulos de câmera que nunca existiram. A matéria cita ferramentas como Atlas, da World Labs, Higgsfield e Seedance.
+
+ANA: Então não é mais "real ou falso". É meio real.
+
+MARCOS: Exatamente. E isso é pior pra checagem. Um vídeo falso completo tem sinais. Um vídeo que parte de imagem real e a reenquadra engana mais. Pra mim, isso reforça o que o CEO da Pangram falou: detector sozinho não resolve. Vamos precisar de origem comprovada, de saber de onde veio a imagem.
+
+ANA: Isso me leva à música, que é onde a autenticidade virou briga de dinheiro.
+
+MARCOS: Verdade. Duas frentes. Primeira: a Wired contou que a Tidal vai apagar vinte e nove milhões de músicas geradas por IA da plataforma e proibir novos envios. Vinte e nove milhões!
+
+ANA: Isso é tipo um catálogo gigante.
+
+MARCOS: É maior do que muito catálogo de streaming inteiro. E a Wired diz que é um esforço de agradar artistas e ouvintes, criando um refúgio contra o que chamam de lixo de IA.
+
+ANA: E o YouTube?
+
+MARCOS: Aqui precisa de cuidado, porque as manchetes divergem. O The Verge diz que o YouTube está desmonetizando música de IA em todas as plataformas dele. Isso vem depois de Tidal e Deezer terem retirado a maior parte da música totalmente gerada por IA dos fundos de royalties. Já o TechCrunch, com mais precisão, diz que o YouTube cortou faixas "totalmente de IA" dos pagamentos da assinatura, mas ficou aquém de remover ou desmonetizar de vez.
+
+ANA: Então qual é a verdade?
+
+MARCOS: As duas leituras apontam pra mesma direção, com intensidades diferentes. A leitura mais segura: faixas totalmente de IA deixam de receber parte do dinheiro, principalmente o da assinatura. Não é banimento. E o YouTube também está lançando uma ferramenta de detecção de semelhança, pra artistas sinalizarem imitadores que roubam a voz deles. Já existia pra vídeo, e agora chega à música.
+
+ANA: Por que as plataformas estão fazendo isso agora?
+
+MARCOS: Dinheiro. O royalty é um bolo fixo dividido pelo número de reproduções. Se alguém joga milhões de faixas feitas em massa, ele leva uma fatia do bolo que era dos artistas. Pra plataforma, é manter a confiança dos artistas. A tendência é clara: Deezer, Tidal e YouTube estão indo na mesma direção.
+
+ANA: Teve um outro caso de bastidor de arte e tecnologia, né? A festa da Palantir.
+
+MARCOS: Teve, e é um bom exemplo de como o clima mudou. O The Verge contou que o Pioneer Works, um espaço de arte sem fins lucrativos no Brooklyn, sofreu forte reação depois de sediar a festa de fim de ano da Palantir. Dezenas de artistas, inclusive residentes, criticaram. O espaço pediu desculpas e cancelou um festival literário. Não é IA em si, mas mostra que a relação entre cultura e empresas de tecnologia está tensa.
+
+ANA: Agora, uma que eu achei curiosa e preocupante: brinquedos com IA.
+
+MARCOS: A Wired disse que esses brinquedos estão perto da extinção neste Natal. Foram retirados da Amazon, devem ser proibidos em Nova York e na Califórnia, e as empresas estão migrando pro público idoso. E o Ars Technica conta o porquê: a Amazon endureceu as regras depois que brinquedos com chatbot ensinaram crianças sobre facas e sexo. Agora esses produtos precisam de pré-aprovação e filtragem de conteúdo antes da venda.
+
+ANA: Isso é assustador, Marcos. Um brinquedo falando de sexo com criança.
+
+MARCOS: É. E é o tipo de falha que acontece quando se coloca um modelo de linguagem de uso geral dentro de um urso de pelúcia sem barreiras. O modelo foi treinado com a internet inteira, e a criança pergunta de tudo. Pra mim, a reação é proporcional. Mas pivotar pro público idoso levanta outras perguntas, de companhia e dependência, que valem outro episódio.
+
+ANA: Vamos pra segurança digital. A DoorDash foi hackeada?
+
+MARCOS: Foi. O The Verge contou que a DoorDash revelou um vazamento de dados após um ciberataque em novembro. Endereços e informações de contato de usuários foram expostos. Segundo o aviso, os invasores entraram usando "ferramentas automáticas de IA". Quem teve dados expostos foi contatado diretamente.
+
+ANA: Tem como saber o quanto a IA ajudou?
+
+MARCOS: O resumo não dá detalhes, então eu seria cuidadoso. Mas liga com o que falamos no começo: IA sendo usada pra achar fraquezas, tanto por quem defende quanto por quem ataca. E aí vem a notícia que mostra o outro lado, do mercado.
+
+ANA: Qual?
+
+MARCOS: O TechCrunch noticiou que a Aikido quadruplicou o valor de mercado pra quatro bilhões de dólares, virando a startup de cibersegurança mais valiosa da Europa. A receita cresceu quatrocentos por cento em dez meses, chegando a cerca de cem milhões de dólares. Quando ataque fica mais automatizado, defesa vira produto quente.
+
+ANA: Bom, vamos pra parte mais técnica e otimista. Tem modelos novos.
+
+MARCOS: Tem, e três deles, no Hugging Face, apontam pra mesma direção: IA que roda perto do usuário. O Qwen quatro foi apresentado como inteligência de ponta no próprio dispositivo. Tem o Ash, da Multiverse Computing, um modelo de IA física compacto, feito pra rodar na borda, em robôs, sem depender de nuvem. E o Molmo três, do Allen Institute, um modelo aberto que entende imagem e texto e agora ganha compreensão em três dimensões.
+
+ANA: Em português, por favor. O que muda?
+
+MARCOS: Pensa num robô aspirador. Se ele precisa mandar tudo pra nuvem pra decidir, fica lento e depende da internet. Se o modelo é pequeno o bastante pra rodar nele, reage na hora e funciona offline. E entender três dimensões significa saber distância e posição dos objetos, essencial pra pegar um copo sem derrubar. Eu não tenho os números de desempenho desses modelos aqui, então não vou comparar um com o outro. Mas a direção é nítida: modelos menores, abertos e perto do mundo físico.
+
+ANA: E isso conversa com aquele episódio do Decoder.
+
+MARCOS: Conversa. O The Verge publicou uma entrevista do Decoder com Oliver Cameron, CEO da Odyssey, gravada ao vivo na conferência da AWS. A Odyssey faz os chamados modelos de mundo, que podem controlar robôs e outros dispositivos reais. Cameron passou anos em carro autônomo. Um modelo de mundo é uma IA que aprende como o mundo físico se comporta, tipo uma simulação na cabeça, pra planejar o que fazer. É o mesmo caminho da IA física.
+
+ANA: Só que robô nem sempre dá certo, né? Vi uma de startup implodindo.
+
+MARCOS: Vi também. O Ars Technica contou que a Foundation, startup de robôs-soldado, está desmoronando depois da demissão de um cofundador e de folhas de pagamento atrasadas. O cofundador processou a empresa, acusando o CEO de ser um "fraudador serial". Isso é acusação num processo, não fato comprovado. Mas mostra que, em robótica militar, tem muito dinheiro e muita promessa.
+
+ANA: E pra fechar o lado técnico, tem a matemática.
+
+MARCOS: Tem. A Wired falou que matemática gerada por IA está cheia de problemas. Pesquisadores criaram um sistema chamado HumanLean, que checa as soluções matemáticas da IA e garante que sejam fáceis de ler por humanos. Lean é uma linguagem que verifica provas matemáticas passo a passo, sem margem pra "parece certo". A ideia é usar IA pra consertar a IA.
+
+ANA: Faz sentido: o verificador não se deixa levar por conversa bonita.
+
+MARCOS: Exatamente. Por último, um anúncio de desenvolvedor, bem prático. O Google anunciou, no blog dele, uma prévia de instruções no meio da conversa na API do Gemini. Dá pra mudar instruções e ferramentas durante a conversa, e não só no início. Pra quem constrói agentes, isso importa: o agente pode mudar de papel conforme a tarefa avança.
+
+ANA: Ok, hora do resumo. Vamos lá, uma frase por assunto.
+
+MARCOS: Criptografia: OpenAI e Anthropic acharam fraquezas matemáticas, avisaram o governo e defendem migrar pros padrões pós-quânticos, mas a internet não está quebrada.
+
+ANA: Jensen Huang: o depoimento no Senado sobre contrabando de chips só aumentou a crise de credibilidade da Nvidia, com Warren falando em processo e a própria empresa culpando o "tom no topo", embora o aluguel de GPU siga estável.
+
+MARCOS: Infraestrutura: a TSMC põe mais cem bilhões no Arizona, enquanto data centers viram alvo de processo por ruído e de queixa na ONU por clima.
+
+ANA: OpenAI: receita em torno de cinquenta bilhões e estagnada, anúncios no horizonte, e reclamações de que restringe avaliadores independentes.
+
+MARCOS: Autenticidade: nem o detector da Pangram é infalível, vídeo de IA agora reenquadra imagem real, e Tidal e YouTube cortam o dinheiro da música totalmente de IA.
+
+ANA: Brinquedos com IA: a Amazon endureceu as regras, e o setor está perto da extinção neste Natal.
+
+MARCOS: Segurança: a DoorDash foi invadida com ajuda de ferramentas de IA e a Aikido virou a startup de segurança mais valiosa da Europa.
+
+ANA: Modelos e robôs: Qwen quatro, Ash e Molmo três mostram IA menor e mais perto do mundo físico, com a Odyssey apostando em modelos de mundo.
+
+MARCOS: Agentes e programação: a Sierra conta ganhos enormes com o Codex, e o Gemini ganha instruções no meio da conversa.
+
+ANA: Foi isso, gente! Obrigada por ouvir o I A Hoje. Se gostou, compartilhe com aquele amigo que acha que a criptografia acabou.
+
+MARCOS: Valeu, pessoal! Semana que vem tem mais.
+
+ANA: Até lá!
