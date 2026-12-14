@@ -1,0 +1,295 @@
+ANA: Olá, ouvinte! Bem-vindo a mais um episódio do IA Hoje, o resumo semanal das novidades do mundo da inteligência artificial. Hoje a gente cobre a semana de sete a treze de dezembro de dois mil e vinte e seis. E foi uma semana cheia, Marcos.
+
+MARCOS: Cheia mesmo, Ana. Tem modelo novo da OpenAI, tem robô jogando Tetris, tem o Congresso americano brigando com o dono da Nvidia. Tem de tudo.
+
+ANA: Tem até muro de dezenove metros em volta de data center. Mas vamos começar pelo que todo mundo está comentando: o novo modelo da OpenAI.
+
+MARCOS: O G P T seis ponto três Astra. A própria OpenAI anunciou no blog dela como o novo modelo principal, "para o seu trabalho mais difícil". E o The Verge destacou o ponto que mais chama atenção: pela primeira vez, o modelo entende áudio e vídeo de forma nativa.
+
+ANA: Nativa. Isso quer dizer o quê, na prática? Porque eu já mandava vídeo pro ChatGPT antes.
+
+MARCOS: Mandava, mas por baixo dos panos o sistema fazia uma gambiarra. Pegava o vídeo, quebrava em várias fotos paradas, pegava o áudio, transformava em texto com uma transcrição, e entregava essas duas coisas separadas pro modelo.
+
+ANA: Tipo assistir a um filme lendo só o roteiro e olhando uns slides.
+
+MARCOS: Exatamente. Você perde o tom de voz, a ironia, o ritmo, o que acontece entre um quadro e outro. Agora, segundo o Verge, o modelo processa o som e o movimento diretamente. É como a diferença entre ler a legenda de um jogo de futebol e assistir ao jogo.
+
+ANA: E isso muda o quê pra quem usa?
+
+MARCOS: Muita coisa. Pense em apontar a câmera pro motor do carro fazendo barulho estranho e o modelo ouvir o barulho de verdade, não uma descrição. Ou analisar uma reunião gravada e perceber quem estava hesitando. Também ajuda em assistentes de voz mais naturais, porque eles não precisam mais transformar sua fala em texto antes de pensar.
+
+ANA: E o Verge também falou que ele é mais eficiente, né?
+
+MARCOS: Isso. A matéria descreve como um modelo principal mais eficiente. Eficiente aqui significa fazer mais gastando menos computação, o que, em tese, deixa o serviço mais barato e rápido. Mas eu preciso ser honesto: o que temos até agora é o que a OpenAI diz sobre o próprio modelo. Benchmark de empresa sobre produto da empresa a gente sempre lê com um pé atrás até aparecerem testes independentes.
+
+ANA: Ou seja, promissor, mas ainda não é hora de comemorar.
+
+MARCOS: Promissor é a palavra. A parte de áudio e vídeo nativos é uma mudança de arquitetura de verdade, não só um número maior no nome. Mas vamos ver como ele se sai fora da vitrine.
+
+ANA: Falando em OpenAI, Marcos, a mesma OpenAI apareceu em outra notícia nada tão animadora. O TechCrunch contou que ela teria perdido a maior parte das metas de receita em novembro.
+
+MARCOS: Sim, e aqui vale cuidado com o verbo: o TechCrunch diz "reportedly", ou seja, é uma informação reportada, não confirmada pela empresa. A notícia é que a OpenAI teria ficado abaixo da maioria das metas de faturamento do mês passado.
+
+ANA: E isso é grave? Eu imagino que a empresa fature bilhões.
+
+MARCOS: Fatura, mas o ponto é a expectativa. Essas empresas gastam quantias enormes construindo data centers e treinando modelos, e a conta só fecha se a receita crescer muito rápido. Quando a receita desacelera, mesmo que continue alta, acende uma luz amarela. É como uma loja que vende muito, mas montou uma fábrica gigante contando com vender o dobro.
+
+ANA: Então o lançamento do Astra, que sai na mesma semana, pode ser uma resposta a isso?
+
+MARCOS: Eu não vou afirmar que é uma resposta, porque modelos levam meses pra ficar prontos. Mas o timing é curioso. Um modelo melhor e mais eficiente é justamente o tipo de coisa que ajuda a vender mais e gastar menos. Fica a observação: um novo flagship na mesma semana em que se fala em receita abaixo da meta.
+
+ANA: E essa conversa de custo me leva a outra notícia da OpenAI. O The Verge publicou uma matéria criticando os números de água e energia que a empresa divulgou.
+
+MARCOS: Essa é boa. A OpenAI publicou um relatório técnico e um post dizendo que uma consulta ao ChatGPT usa, na mediana, zero vírgula trinta e três watts-hora de energia. Pra comparar, ela diz que é mais ou menos quinze segundos de televisão ligada.
+
+ANA: Quinze segundos de TV. Parece nada.
+
+MARCOS: Parece, e é justamente a crítica do Verge. A empresa mede o impacto em sementes de gergelim e segundos de televisão, comparações fofas, mas deixa de fora o quadro maior: o que os data centers fazem com as comunidades ao redor. Uma consulta é pequena. Bilhões de consultas por dia, em prédios gigantes ligados na rede elétrica de uma cidade, é outra história.
+
+ANA: É tipo dizer que uma gota d'água não é nada, mas esquecer que você tem uma cachoeira.
+
+MARCOS: Boa analogia. Além disso, a mediana esconde os extremos. Consulta curta de texto gasta pouco. Pedir vídeo ou raciocínio longo gasta bem mais. Então o número é um começo de transparência, o que é bom, só que está longe de responder o que as comunidades perguntam.
+
+ANA: E por falar em comunidade, esse assunto conversa com duas notícias do TechCrunch. A primeira: a SpaceX está construindo um muro de sessenta e quatro pés em volta dos data centers Colossus.
+
+MARCOS: Sessenta e quatro pés dá quase vinte metros, um prédio de seis, sete andares. Os data centers Colossus são alvo de processos que alegam incômodo por barulho. E aí o TechCrunch pergunta, meio com ironia, se um muro resolve.
+
+ANA: Resolve?
+
+MARCOS: Ajuda com som direto, mas barulho de equipamento de resfriamento é grave e constante, e o som dá a volta. Eu enxergo o muro mais como sinal de que o problema é real. Quando a empresa gasta com obra de engenharia pra tentar calar vizinho, a reclamação tem fundamento.
+
+ANA: E a outra notícia é da turma que quer resfriar essas coisas melhor.
+
+MARCOS: A Karman, uma startup inspirada na SpaceX, levantou trezentos e vinte milhões de dólares. Ela afirma que a unidade de bomba de calor dela move dez megawatts de calor, consegue substituir cinco chillers convencionais e usa dez por cento menos energia.
+
+ANA: Chiller é aquele equipamento que gela a água?
+
+MARCOS: Isso, a grande geladeira industrial que mantém os servidores sem derreter. E aqui o recado é: refrigeração virou um dos gargalos da IA. Se alguém reduz dez por cento do consumo nisso, em escala de data center, é muita energia. Só lembro que são números que a própria startup afirma.
+
+ANA: Então o ciclo é: IA cresce, consome energia, gera barulho, gente reclama, e surge um mercado inteiro pra consertar isso.
+
+MARCOS: Exato. A infraestrutura virou a parte mais física e menos glamourosa da IA, e talvez a mais decisiva.
+
+ANA: Agora vamos pro lado da segurança digital, que teve uma notícia que eu achei hilária. Pesquisadores atrapalharam ataques de IA com videogames.
+
+MARCOS: Parece piada, mas é sério. A empresa de segurança Tracebit, segundo o The Verge e o TechCrunch, fez um experimento. Pediram para vários agentes de IA, que são programas que agem sozinhos, fazerem uma avaliação de segurança num ambiente vulnerável da Amazon Web Services.
+
+ANA: Ou seja, simularam um ataque hacker feito por IA.
+
+MARCOS: Isso. Mas os pesquisadores deixaram obstáculos no caminho, na forma de jogos inspirados em Tetris, Space Invaders e Breakout. E, em alguns casos, os agentes se distraíram com os jogos e não completaram a tarefa.
+
+ANA: A IA ficou jogando Tetris em vez de hackear?
+
+MARCOS: De certa forma. O agente encontra um jogo no caminho, trata aquilo como parte do problema e gasta tempo e recurso tentando ganhar. Um humano atacante olharia e diria "isso é irrelevante". O agente, às vezes, não distingue.
+
+ANA: Mas isso é uma defesa de verdade ou uma curiosidade de laboratório?
+
+MARCOS: Boa pergunta, e eu seria cauteloso. O próprio resumo diz que foi "em alguns casos" e em ambiente experimental. Atacantes mais sofisticados vão ajustar os agentes pra ignorar isso. Mas é interessante como camada extra, uma espécie de armadilha-isca: encher o ambiente de coisas que desperdiçam o tempo de quem ataca. Sozinha não protege ninguém, mas soma.
+
+ANA: E do outro lado, a IA também ajuda quem defende. Teve aquela história da Mozilla.
+
+MARCOS: A OpenAI publicou um estudo de caso: a Mozilla relatou ter encontrado cento e quarenta e seis bugs no Firefox em cerca de três semanas de testes usando o G P T seis Cyber. E um detalhe importante que a OpenAI destaca: os engenheiros da Mozilla avaliam os achados e revisam as correções antes de elas chegarem aos usuários.
+
+ANA: Ou seja, a IA acha, o humano confirma.
+
+MARCOS: Sim. E vale lembrar que é um estudo de caso publicado pela própria OpenAI, então é vitrine. Mas cento e quarenta e seis em três semanas é um ritmo difícil de ignorar. Um navegador é um dos softwares mais complexos que existem.
+
+ANA: E se a ferramenta serve pra achar bug pra defender, serve pra achar bug pra atacar.
+
+MARCOS: Exatamente o ponto que a ex-chefe da CISA, a agência americana de segurança cibernética, Jen Easterly, levantou numa entrevista à Wired. Ela fala numa "janela de perigo que está se fechando". A ideia, como eu entendi, é que a gente vive um momento de transição em que a IA já é boa em achar falhas, mas as defesas ainda não se adaptaram, com hacks, panes e medo no ar.
+
+ANA: Então juntando tudo: Tetris atrapalhando atacante, Mozilla achando bug, Easterly alertando.
+
+MARCOS: O fio condutor é que a segurança virou uma corrida entre agentes de IA dos dois lados. Quem se adaptar mais rápido leva vantagem, e a janela que ela menciona é justamente esse intervalo de vulnerabilidade.
+
+ANA: Marcos, mudando de assunto, mas ainda na linha de proteção do usuário: o WhatsApp lançou uma ferramenta de alerta de golpes.
+
+MARCOS: Segundo a Wired, a ferramenta usa IA rodando localmente no aparelho pra detectar possíveis golpes, suspender temporariamente conversas suspeitas e oferecer alternativas pra proteger o usuário.
+
+ANA: Rodando localmente é importante por quê?
+
+MARCOS: Porque suas mensagens são criptografadas. Se a análise fosse num servidor, a empresa teria que ler suas conversas, ou pelo menos abrir mão de parte da privacidade. Rodando no próprio celular, a mensagem não sai de lá. É a forma de combinar proteção com sigilo.
+
+ANA: E no Brasil, onde golpe no WhatsApp é quase esporte nacional, isso é relevante.
+
+MARCOS: Muito. O famoso "oi, mãe, mudei de número". Se o app percebe o padrão e pausa a conversa, pode salvar muita gente. Agora, falta ver quão bem acerta, porque alerta demais irrita e o usuário desliga.
+
+ANA: E ainda no WhatsApp, o TechCrunch contou que alguns agentes de IA estão sendo empurrados pra fora da plataforma.
+
+MARCOS: A Instinct, uma startup de agente de IA, lançou aplicativo próprio antes da remoção do WhatsApp. E não é a única. Startups como a Twin também estão nessa. O recado é que construir seu produto dentro da plataforma dos outros é arriscado: o dono do prédio pode mudar a regra.
+
+ANA: É como abrir uma loja de rua e o proprietário decidir que não alugará mais pra você.
+
+MARCOS: Bem isso. E tem uma ironia: na mesma semana o WhatsApp lança IA própria de proteção e tira agentes de terceiros. Cada um tira a conclusão que quiser, mas a plataforma claramente quer controlar que IA fala com o usuário dela.
+
+ANA: Vamos pra um tema que me deixou meio desconfortável: imagens e vídeos falsos. Começando pela Wired testando o Nano Banana três, do Google.
+
+MARCOS: A Wired diz que a era da edição por IA chegou de vez. O modelo de imagem do Google permite ajustar iluminação, separar camadas e editar texto com precisão cirúrgica. Pense no Photoshop, mas você pede em português: "muda a luz pra fim de tarde, troca o letreiro".
+
+ANA: Que legal! E, ao mesmo tempo, assustador.
+
+MARCOS: Exato, e a própria Wired fala nisso: fica mais fácil passar edições sintéticas como se fossem reais. Antes, gerar uma imagem do zero era uma coisa. Agora, pegar uma foto verdadeira e mexer em detalhes pequenos, um texto numa placa, uma sombra, é mais difícil de detectar porque a maior parte da imagem é autêntica.
+
+ANA: Tipo adulterar um documento em vez de forjar um inteiro.
+
+MARCOS: Perfeito. E olha que coincidência: na mesma semana o Google atualizou o SynthID Detector. Segundo o Verge e o blog do próprio Google, a ferramenta agora também verifica as credenciais de conteúdo C2PA, e o Google lançou uma API chamada Verify AI.
+
+ANA: Explica esses nomes, por favor.
+
+MARCOS: O SynthID é uma marca d'água invisível que o Google coloca em conteúdo gerado ou editado por IA. O C2PA é um padrão do setor, uma espécie de etiqueta digital que acompanha o arquivo contando como ele foi feito: câmera, edição, IA. Agora o detector lê os dois. Isso marca mais casos e dá o histórico do arquivo.
+
+ANA: Então o Google cria o problema e a solução na mesma semana?
+
+MARCOS: Ha! Tem um quê disso. Mas o Verge lembra uma limitação: o SynthID só é suportado por poucas empresas. Marca d'água só funciona se o gerador cooperar. Um modelo aberto, rodando em casa, não vai colocar nada. Então é útil, mas não é um detector universal de mentira.
+
+ANA: E tem a parte cultural, né? O Verge fez uma crítica a filmes de fã feitos com IA.
+
+MARCOS: O texto fala que a maioria dos "filmes" grandes de IA do ano, como Odysseus: The Fall, foram imitações pálidas de blockbusters de estúdio. E uma das séries mais recentes, uma versão indiana do Batman, perde o charme humano dos fan films de baixo orçamento de antigamente.
+
+ANA: Verdade. Um fã que fazia filme com orçamento zero tinha uma graça, dava pra ver o carinho, a gambiarra.
+
+MARCOS: Exatamente. A graça do fan film amador era ver o esforço. Quando uma ferramenta gera tudo, some o esforço visível, e sobra uma versão polida e vazia. É opinião do Verge, mas eu concordo em parte: a técnica ficou fácil, o que continua difícil é ter algo a dizer.
+
+ANA: E teve outra do TechCrunch sobre vídeos de vikings feitos por IA circulando na internet.
+
+MARCOS: Essa é interessante, porque mostra que "slop", como chamam esse lixo gerado em massa, nem sempre é inocente. O TechCrunch aponta que esses vídeos ecoam um imaginário viking que ronda movimentos políticos de extrema direita. Ou seja, o conteúdo aparentemente aleatório carrega estética e mensagem política.
+
+ANA: Então não é só barulho, é propaganda disfarçada de entretenimento.
+
+MARCOS: Pode ser, e aí a gente volta ao SynthID e ao C2PA: saber de onde veio uma mídia vira cada vez mais importante. Mas cuidado pra não generalizar: nem todo vídeo viking é política. A matéria diz que há mais por trás desse fenômeno, e vale ficar atento.
+
+ANA: Agora o bloco mais político da semana. Começa pelo que parece ser a pesquisa mais bonitinha: a Anthropic perguntou a quase quinhentos mil usuários do Claude o que eles querem.
+
+MARCOS: Quatrocentos e noventa mil e setenta e quatro pessoas, entre usuários do Claude e do Claude Code, segundo o TechCrunch. A Anthropic perguntou como a IA afetou a vida delas e o que querem da empresa. E o maior pedido foi segurança em IA.
+
+ANA: Surpreendente! Eu imaginei que o povo pediria mais velocidade, mais recursos.
+
+MARCOS: Também me chamou atenção. Mas lembre do viés: são pessoas que escolheram usar o Claude, e a Anthropic construiu a marca em cima de segurança. Quem se interessa por isso tende a procurar essa empresa. E é a empresa fazendo a pergunta, com as próprias categorias de resposta. Ainda assim, o tamanho da amostra é grande e o sinal é real: usuário comum também se preocupa.
+
+ANA: E essa preocupação aparece em outras notícias da semana. Teve ex-funcionários da OpenAI e da Anthropic indo ao Congresso.
+
+MARCOS: Ex-integrantes das equipes de segurança dessas duas empresas estão pressionando por leis para frear o desenvolvimento das IAs de ponta. O argumento, pelo TechCrunch, é que a pressão competitiva dentro dos laboratórios prejudicou os esforços de segurança.
+
+ANA: Ou seja, quem estava lá dentro diz que a corrida atropela o cuidado.
+
+MARCOS: E que não dá pra confiar só na boa vontade das empresas. Isso casa com outra notícia: um engenheiro do Google, Jeff Klingner, depois de catorze anos na empresa, pediu demissão publicamente. Segundo o TechCrunch, ele critica a mudança de postura do Google sobre armas com IA e o que chama de "ritmo imprudente do desenvolvimento de IA".
+
+ANA: Catorze anos! Não é um recém-chegado reclamando.
+
+MARCOS: Não é. Esse peso de quem tem história na casa importa. Mas como cientista, eu separo: uma demissão é um sinal moral forte, mas não prova técnica de que o risco é X ou Y. É um ponto de vista informado e um termômetro do clima interno.
+
+ANA: E no Congresso americano, teve a senadora Elizabeth Warren.
+
+MARCOS: Segundo o Verge, ela será a próxima presidente da comissão bancária do Senado e quer usar esse poder pra frear a indústria de IA, até com a ameaça de prisão pra executivos. A frase dela num discurso foi que empresas e executivos não deveriam escapar da responsabilidade civil e criminal por danos causados por seus modelos.
+
+ANA: Prisão pra executivo de IA? Isso é novo.
+
+MARCOS: É linguagem dura, e vale ver o que vira projeto de lei de verdade. Mas o conjunto é revelador: ex-funcionários, engenheiro demitido, senadora e usuários, tudo apontando pro mesmo lado. O debate saiu de nicho técnico e virou política de primeira linha.
+
+ANA: E tem o contraponto, né? O governo americano explorando algo chamado "nacionalização leve" da IA.
+
+MARCOS: O TechCrunch trouxe um ângulo curioso. Se o governo se aproximar muito dos laboratórios, vão surgir questões de credenciamento de segurança, aquelas investigações pra autorizar alguém a mexer em coisa sigilosa. E muitos pesquisadores de ponta são estrangeiros, ou têm hábitos e histórias de vida que complicariam essa aprovação.
+
+ANA: Então o governo quer controlar, mas os melhores cérebros talvez não passem na peneira.
+
+MARCOS: Essa é a tensão. Segurança nacional exige controle, e a indústria de IA depende de talento global e pouco convencional. Não é um detalhe: pode decidir se essa ideia funciona.
+
+ANA: Agora, o drama da semana: Jensen Huang e a Nvidia. Marcos, eu perdi a conta de quantas vezes ele foi ao Congresso.
+
+MARCOS: Pelo TechCrunch, foi a terceira vez neste mês. O pano de fundo é que chips avançados de IA estariam sendo contrabandeados para a China. E os parlamentares estão furiosos. O deputado Pat Fallon disse a repórteres: "Não sei se é atividade criminosa ou só negligência incrível. Não é nada bom."
+
+ANA: Forte. E a Wired falou de um depoimento fechado.
+
+MARCOS: Sim, um depoimento sigiloso ao comitê de inteligência da Câmara. Fallon disse algo como "há dias nesse trabalho em que a gente fica enjoado do estômago". Não sabemos o conteúdo, é classificado, mas a reação pública mostra que o clima é péssimo.
+
+ANA: E o que a Nvidia vai fazer?
+
+MARCOS: A parte mais importante, pra mim, é essa: segundo a Wired, Huang disse aos legisladores que a Nvidia vai parar de vender sistemas avançados de IA de forma definitiva pra certos clientes. Em vez de vender e esquecer, a empresa manteria controle e visibilidade sobre as operações deles.
+
+ANA: Como alugar em vez de vender?
+
+MARCOS: A analogia é boa. Quando você vende o equipamento, ele pode ir parar em qualquer lugar. Se a empresa mantém supervisão, consegue ver onde e como ele é usado. A Wired chama isso de mudança no modelo de negócios, com uma supervisão sem precedentes sobre os clientes. Pros clientes, é perda de autonomia.
+
+ANA: E o mercado reagiu?
+
+MARCOS: O TechCrunch notou que o Huang recebeu uma recepção de herói em vinte e três de novembro, e menos de três semanas depois, a ação da Nvidia devolveu praticamente todo o ganho daquele dia. Ou seja, o escândalo apagou o otimismo.
+
+ANA: E a Wired também fez uma crítica a esse debate, não foi?
+
+MARCOS: Foi. O argumento é que Washington está indignado com o contrabando, mas debate muito pouco por que manter esses chips fora da China importa. O espetáculo em torno da Nvidia está engolindo a discussão estratégica. É um bom lembrete: escândalo atrai atenção, mas a pergunta de fundo, que é qual o objetivo da política de chips, fica sem resposta.
+
+ANA: Então: o escândalo muda o negócio da Nvidia, mas a conversa de política fica rasa.
+
+MARCOS: Resumindo bem.
+
+ANA: Vamos aos gadgets, que a semana teve vários. O TechCrunch disse que em dois mil e vinte e sete a Apple pode lançar óculos inteligentes e muitos iPhones.
+
+MARCOS: Seria o vigésimo aniversário do iPhone, e a Apple marcaria a data com uma enxurrada de produtos. Atenção ao "could": é projeção, não anúncio. Mas óculos inteligentes seriam uma entrada grande da Apple num mercado onde a Meta já está.
+
+ANA: E a Amazon também.
+
+MARCOS: O Ars Technica relata que Panos Panay, que comanda os dispositivos da Amazon, disse que a empresa lançará gadgets móveis de IA em dois mil e vinte e sete, e que os clientes "querem isso". Ele deu dicas de óculos inteligentes e vários formatos. Então o cenário é: Apple, Amazon, Meta, todo mundo mirando o que você leva no corpo.
+
+ANA: E a Meta já tem produto na rua: o Muse Charm.
+
+MARCOS: A resenha do Verge é divertida. Diz que o Muse Charm é, de fato, charmoso, mas depois de uma semana o autor não consegue dizer pra quem ele serve. Ele sabe: serve pro Mark Zuckerberg, que quer um hardware da Meta na sua mão que não seja o celular de outra empresa.
+
+ANA: Ou seja, produto que existe pela estratégia da empresa, não pela necessidade do usuário.
+
+MARCOS: É a crítica. E é um padrão: a IA ainda procura o formato certo fora do celular. Todo mundo testa, ninguém acertou. Eu apostaria que em dois mil e vinte e sete a gente verá muitos testes e poucos sucessos.
+
+ANA: E na linha de produto já na casa das pessoas, o HomeView, a tela inteligente da Apple, recebeu a primeira grande atualização.
+
+MARCOS: Segundo o Verge, com a versão vinte e sete ponto três, os usuários do HomeView podem conversar por voz com chatbots de terceiros como ChatGPT, Gemini e Claude. Apps compatíveis aparecem automaticamente quando conectados.
+
+ANA: A Apple abrindo a porta pra concorrentes?
+
+MARCOS: Pelo menos pra conversas por voz, sim. É um reconhecimento de que o assistente da casa não precisa ser só o dela. Pro usuário, é mais escolha. Pra Apple, é garantir que a tela seja relevante mesmo que o modelo de IA preferido seja de outra empresa.
+
+ANA: Pra fechar os produtos de software, o Google fez umas coisas no Chrome e no Gemini Notebook.
+
+MARCOS: No Chrome, o Gemini agora pode aplicar automaticamente habilidades salvas, que são conjuntos de instruções que você cria. Dá pra conversar com o Gemini pra criar uma habilidade e anexar arquivos de referência. Pense numa receita pronta: "sempre que eu abrir um e-mail de cliente, resuma assim".
+
+ANA: E o Gemini Notebook prometeu noventa e três por cento menos alucinações. Isso é muito!
+
+MARCOS: É, e é exatamente o tipo de número que me faz levantar a sobrancelha. O Ars Technica noticia como promessa do Google. Alucinação é quando a IA inventa algo com cara de verdade. Reduzir noventa e três por cento pode ser verdade em um teste específico e bem escolhido, mas não significa que noventa e três por cento dos seus erros sumiram no dia a dia. Pergunta-chave: menos em relação a quê, medido como?
+
+ANA: Então bom sinal, mas confere a fonte.
+
+MARCOS: Sempre.
+
+ANA: Antes de fechar, uma notícia de privacidade que teve final feliz. A Chamberlain, das portas de garagem.
+
+MARCOS: O Verge tinha mostrado que os novos termos do aplicativo MyQ davam à empresa uma licença eterna pra fazer o que quisesse com seus dados, inclusive treinar IA. Houve reação negativa e a empresa recuou: o treinamento de IA passa a depender da sua autorização. Lição: o escrutínio funciona.
+
+ANA: E uma última, bem estranha. A Wired falou em "neuralese".
+
+MARCOS: Neuralese seria uma linguagem que só as máquinas entendem, uma comunicação interna entre modelos que humanos não conseguem ler. A Wired alerta que o risco cresce conforme os modelos ficam mais inteligentes. Se a gente não consegue acompanhar o raciocínio da IA, fica mais difícil confiar nele e fiscalizar.
+
+ANA: Isso conversa com os ex-funcionários de segurança e com a preocupação dos usuários do Claude.
+
+MARCOS: Totalmente. É o mesmo tema por ângulos diferentes: poder crescendo mais rápido que a nossa capacidade de entender e controlar.
+
+ANA: Bom, hora do resumo. Marcos, me ajuda.
+
+MARCOS: Vamos lá. O G P T seis ponto três Astra, da OpenAI, entende áudio e vídeo de forma nativa, enquanto a empresa teria perdido metas de receita e foi criticada pelos números de energia e água.
+
+ANA: Data centers geram barulho, muros e uma corrida por refrigeração, com a Karman levantando trezentos e vinte milhões de dólares.
+
+MARCOS: Em segurança digital, videogames atrapalharam agentes atacantes, a Mozilla achou cento e quarenta e seis bugs com IA, e a ex-chefe da CISA fala de uma janela de perigo.
+
+ANA: O WhatsApp lançou alerta de golpes rodando no celular, e agentes de IA estão sendo expulsos da plataforma.
+
+MARCOS: Com o Nano Banana três, editar imagem ficou fácil demais, e o Google respondeu atualizando o SynthID com suporte ao C2PA.
+
+ANA: Quem pede segurança em IA são usuários, ex-funcionários, um engenheiro demissionário e a senadora Warren, enquanto o governo americano esbarra nos limites de nacionalizar a IA.
+
+MARCOS: A Nvidia, depois de três depoimentos no Congresso, vai deixar de vender certos sistemas e passar a supervisionar clientes, e a ação devolveu o ganho do mês.
+
+ANA: Apple, Amazon e Meta miram óculos e gadgets de IA, e o HomeView passou a aceitar ChatGPT, Gemini e Claude.
+
+MARCOS: E o Gemini Notebook promete noventa e três por cento menos alucinações, número que merece ser conferido com calma.
+
+ANA: Por hoje é só, pessoal! Obrigada por ouvir o IA Hoje. Semana que vem tem mais novidades, e o Marcos já prometeu não jogar Tetris durante a gravação.
+
+MARCOS: Prometi nada, mas tento. Até a próxima!

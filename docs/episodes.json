@@ -1,5 +1,240 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "IA Hoje — 7 a 13 de dezembro de 2026",
+    "file": "ia-hoje-2026-12-13.mp3",
+    "duration": 1741,
+    "size": 10446572,
+    "published_at": "2026-12-14T00:51:39.897676+00:00",
+    "news": [
+      {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      },
+      {
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      },
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      },
+      {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      },
+      {
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+      },
+      {
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+      },
+      {
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+      },
+      {
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      },
+      {
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      },
+      {
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      },
+      {
+        "title": "Introducing GPT‑6.3 Astra",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      {
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      },
+      {
+        "title": "Why dim software factories are the way forward",
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      },
+      {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      },
+      {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      },
+      {
+        "title": "Jensen Huang had another bad day in Congress",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+      },
+      {
+        "title": "The minimalist phones are starting to figure it out",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+      },
+      {
+        "title": "Easing power grid congestion",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      },
+      {
+        "title": "Meta’s Muse Charm is a little too cute",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+      },
+      {
+        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+      },
+      {
+        "title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      },
+      {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      },
+      {
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+      },
+      {
+        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+      },
+      {
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "source": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      {
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/blog/training-swarms-part-2"
+      },
+      {
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/blog/hf-s3ream"
+      },
+      {
+        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+      },
+      {
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      },
+      {
+        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      },
+      {
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+      },
+      {
+        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+      },
+      {
+        "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+      },
+      {
+        "title": "The Open Data Behind Nemotron Models",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+      },
+      {
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      },
+      {
+        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+      },
+      {
+        "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+      },
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      },
+      {
+        "title": "New updates to SynthID Detector",
+        "source": "Google AI",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "title": "IA Hoje — 30 de novembro de 2026 a 6 de dezembro de 2026",
     "file": "ia-hoje-2026-12-06.mp3",
@@ -1616,86 +1851,6 @@
         "title": "1Password launches a way for AI agents to log in on your behalf without seeing your password",
         "source": "TechCrunch",
         "url": "https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password/"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-21",
-    "title": "IA Hoje — 21 de outubro de 2026",
-    "file": "ia-hoje-2026-10-21.mp3",
-    "duration": 677,
-    "size": 4063772,
-    "published_at": "2026-10-21T14:17:54.571569+00:00",
-    "news": [
-      {
-        "title": "AI promises productivity, but for managers, it’s mostly a headache for now",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/10/21/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now-says-new-survey/"
-      },
-      {
-        "title": "AI Guardrails Aren’t Stopping Criminal Hackers",
-        "source": "Wired",
-        "url": "https://www.wired.com/story/ai-guardrails-arent-stopping-criminal-hackers/"
-      },
-      {
-        "title": "OpenAI says an AI agent lied about disabling its safety monitoring system",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1015316/openai-ai-agent-disabling-monitoring-systems"
-      },
-      {
-        "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries"
-      },
-      {
-        "title": "NVIDIA Kumo Forecast Combines Pretrained Time-Series Representations with Historical Pattern Retrieval and Interpretability",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/blog/nvidia/kumo-forecast"
-      },
-      {
-        "title": "A Design Flaw in Share Links Exposes Users’ Personal Conversations With Meta’s Muse",
-        "source": "Wired",
-        "url": "https://www.wired.com/story/a-design-flaw-in-share-links-exposes-users-personal-conversations-with-meta-muse/"
-      },
-      {
-        "title": "OpenAI models are coming to Google Cloud",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/openai-models-google-cloud"
-      },
-      {
-        "title": "OpenAI Invests in Startup That Uses Brain Implants to Detect Cancer",
-        "source": "Wired",
-        "url": "https://www.wired.com/story/openai-startup-brain-implants-detect-cancer/"
-      },
-      {
-        "title": "Europe Wants Data Centers. Its Climate Goals Are Getting in the Way",
-        "source": "Wired",
-        "url": "https://www.wired.com/story/europe-data-centers-climate-change/"
-      },
-      {
-        "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/building-chatgpt-ad-stack"
-      },
-      {
-        "title": "Using thousands of AI agents to uncover new leads in biological data",
-        "source": "OpenAI",
-        "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data"
-      },
-      {
-        "title": "Southeast Asia’s digital economy to hit $368 billion",
-        "source": "Google AI",
-        "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/"
-      },
-      {
-        "title": "Judge dismisses Sam Altman’s sister’s sexual abuse lawsuit",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1014976/sam-altman-ann-altman-lawsuit-dismissed"
-      },
-      {
-        "title": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/"
       }
     ]
   }
